@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:40:27.580659+00:00",
+  "updatedAt": "2026-12-07T02:07:34.278029+00:00",
   "channels": [
     {
       "group": "기타",
@@ -417,7 +417,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCyYtDUKiBPlqOZ9PUJlRjbA",
       "thumbnail": "https://yt3.ggpht.com/NOxq8ww3bTo_M2Wv2SLlONg9p9EsKIp24Hy5JqkSktoxIcxCQvNCDpfPW3DcB5Ls0uK7t3vZIg=s88-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 47900,
-      "videoCount": 376
+      "videoCount": 377
     },
     {
       "group": "장관급",
@@ -549,7 +549,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCCSCFEMcWJCeJuNSY85h4pA",
       "thumbnail": "https://yt3.ggpht.com/1ZYm7IqdnjbNB6wGhss7kk45EOHANkFido02kAKTl-Huq6mkR_y2ih8I8Dcx6maYaeMuJ6ay__E=s88-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 21800,
-      "videoCount": 1236
+      "videoCount": 1237
     },
     {
       "group": "차관급",
@@ -565,6 +565,48 @@
   ],
   "videos": [
     {
+      "group": "차관급",
+      "channelName": "조달청",
+      "handle": "ppsprno1",
+      "channelId": "UCCSCFEMcWJCeJuNSY85h4pA",
+      "videoId": "j3c69GKg2Ws",
+      "videoUrl": "https://www.youtube.com/watch?v=j3c69GKg2Ws",
+      "title": "어디라고? 정부조달콜센터! 🎵",
+      "publishedAt": "2026-12-07T02:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/j3c69GKg2Ws/mqdefault.jpg",
+      "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "group": "차관급",
+      "channelName": "기획예산처",
+      "handle": "기획예산처",
+      "channelId": "UCyYtDUKiBPlqOZ9PUJlRjbA",
+      "videoId": "oXk-o37e9_8",
+      "videoUrl": "https://www.youtube.com/watch?v=oXk-o37e9_8",
+      "title": "[Quest.1] 2027 국민예산 국회 확정, 나라살림 업데이트 완료!",
+      "publishedAt": "2026-12-07T01:59:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/oXk-o37e9_8/mqdefault.jpg",
+      "viewCount": 3,
+      "likeCount": 2,
+      "commentCount": 0
+    },
+    {
+      "group": "장관급",
+      "channelName": "문화체육관광부",
+      "handle": "문화체육관광부",
+      "channelId": "UCXXA3M3rNQ1NTJZyUJOekPw",
+      "videoId": "-FfeEtPhnMA",
+      "videoUrl": "https://www.youtube.com/watch?v=-FfeEtPhnMA",
+      "title": "🎮 게임 속 세상이 현실로! 지스타 2026, 내년에 또 만나요! 👋",
+      "publishedAt": "2026-12-07T01:46:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/-FfeEtPhnMA/mqdefault.jpg",
+      "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
       "group": "장관급",
       "channelName": "농림축산식품부",
       "handle": "mafrakorea",
@@ -574,8 +616,8 @@
       "title": "1,000명의 목소리가 만든 동물복지의 변화｜2026년 동물복지 정책참여단",
       "publishedAt": "2026-12-07T01:23:42Z",
       "thumbnail": "https://i.ytimg.com/vi/0IfCJiKhY6M/mqdefault.jpg",
-      "viewCount": 7,
-      "likeCount": 1,
+      "viewCount": 16,
+      "likeCount": 3,
       "commentCount": 0
     },
     {
@@ -588,9 +630,9 @@
       "title": "[대통령 풀영상] 이재명 대통령, 청와대 관저에서 첫 출근길 풀영상 #이재명#대통령#김혜경여사#청와대#ktv#이매진",
       "publishedAt": "2026-12-07T01:07:59Z",
       "thumbnail": "https://i.ytimg.com/vi/Ryx9EsBowZw/mqdefault.jpg",
-      "viewCount": 3549,
-      "likeCount": 1572,
-      "commentCount": 144
+      "viewCount": 4450,
+      "likeCount": 3076,
+      "commentCount": 262
     },
     {
       "group": "장관급",
@@ -602,8 +644,8 @@
       "title": "눈 오는 날, 신나게 놀기 전에 이것부터! ⛄ l 학교종이 땡땡땡🔔",
       "publishedAt": "2026-12-07T01:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/2eJSdr-J3Fg/mqdefault.jpg",
-      "viewCount": 14,
-      "likeCount": 1,
+      "viewCount": 15,
+      "likeCount": 2,
       "commentCount": 0
     },
     {
@@ -616,8 +658,8 @@
       "title": "누군가의 삶을 바꾸기 위해, 연구실 밖으로 나섰다",
       "publishedAt": "2026-12-07T01:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/ZP2c0smZlf4/mqdefault.jpg",
-      "viewCount": 140,
-      "likeCount": 3,
+      "viewCount": 212,
+      "likeCount": 5,
       "commentCount": 0
     },
     {
@@ -630,8 +672,22 @@
       "title": "연금저축 깨기 전에 잠깐! 중도해지 세금부터 주식 양도소득세 환급까지 [국세매거진] #국세청 #세금 #절세",
       "publishedAt": "2026-12-07T01:00:13Z",
       "thumbnail": "https://i.ytimg.com/vi/C9ZtImBBg8o/mqdefault.jpg",
-      "viewCount": 11,
+      "viewCount": 12,
       "likeCount": 5,
+      "commentCount": 0
+    },
+    {
+      "group": "기타",
+      "channelName": "KTV 이매진",
+      "handle": "KTV이매진",
+      "channelId": "UCj8Snyrs1y-wnBQiUmGrTjw",
+      "videoId": "nDFMw1t-_wU",
+      "videoUrl": "https://www.youtube.com/watch?v=nDFMw1t-_wU",
+      "title": "(26.12.7.) 국민안전 플러스 프로젝트 관련 김성완 대변인 브리핑",
+      "publishedAt": "2026-12-07T00:24:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/nDFMw1t-_wU/mqdefault.jpg?v=6b15fcc0",
+      "viewCount": 599,
+      "likeCount": 190,
       "commentCount": 0
     },
     {
@@ -644,8 +700,8 @@
       "title": "세계가 주목하는 K-뷰티! 💄 올리브영 뷰티맨션 성수에서 찾은 K-뷰티의 인기 비결은?",
       "publishedAt": "2026-12-07T00:22:32Z",
       "thumbnail": "https://i.ytimg.com/vi/WkoUuwf2c_4/mqdefault.jpg",
-      "viewCount": 27,
-      "likeCount": 3,
+      "viewCount": 34,
+      "likeCount": 4,
       "commentCount": 0
     },
     {
@@ -686,9 +742,9 @@
       "title": "1,672일 만에 완전한 복귀",
       "publishedAt": "2026-12-06T08:39:56Z",
       "thumbnail": "https://i.ytimg.com/vi/ikFnW_ErK4I/mqdefault.jpg",
-      "viewCount": 84930,
-      "likeCount": 11418,
-      "commentCount": 1271
+      "viewCount": 85682,
+      "likeCount": 11474,
+      "commentCount": 1276
     },
     {
       "group": "기타",
@@ -700,9 +756,9 @@
       "title": "[명言명心] 전자정부 세계 1위! 대한민국의 높아진 위상~ 국민의 더 나은 일상을 위해 이재명 정부는 오늘도 열일 중! #이재명#대통령#전자정부#세계1위#대한민국#행정#이매진",
       "publishedAt": "2026-12-06T08:25:38Z",
       "thumbnail": "https://i.ytimg.com/vi/vqlbcSYaDv0/mqdefault.jpg",
-      "viewCount": 10299,
-      "likeCount": 644,
-      "commentCount": 33
+      "viewCount": 10549,
+      "likeCount": 649,
+      "commentCount": 34
     },
     {
       "group": "기타",
@@ -714,9 +770,9 @@
       "title": "1,672일 만에 완전한 복귀! 오늘 입주했어요~#이재명#대통령#청와대#복귀#이매진",
       "publishedAt": "2026-12-06T08:08:29Z",
       "thumbnail": "https://i.ytimg.com/vi/_g1YAh4eBX0/mqdefault.jpg",
-      "viewCount": 31421,
-      "likeCount": 3374,
-      "commentCount": 217
+      "viewCount": 31652,
+      "likeCount": 3410,
+      "commentCount": 218
     },
     {
       "group": "차관급",
@@ -728,8 +784,8 @@
       "title": "2026년 12월 국가데이터처 확대간부회의",
       "publishedAt": "2026-12-06T07:22:40Z",
       "thumbnail": "https://i.ytimg.com/vi/QNtHRNzh1pA/mqdefault.jpg?v=6b150d43",
-      "viewCount": 186,
-      "likeCount": 14,
+      "viewCount": 191,
+      "likeCount": 16,
       "commentCount": 0
     },
     {
@@ -742,9 +798,9 @@
       "title": "KTX 타고 갈 때 터널이 없다면? 우리 집 땅 밑에도 숨은 단층이?🔍 경주 지진 이후 10년의 기록 | 심층의 시선 EP.01",
       "publishedAt": "2026-12-06T02:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/SAhVd8VGV4g/mqdefault.jpg",
-      "viewCount": 1004,
+      "viewCount": 1038,
       "likeCount": 17,
-      "commentCount": 0
+      "commentCount": 1
     },
     {
       "group": "기타",
@@ -756,8 +812,8 @@
       "title": "[잼's week] 이 대통령의 일주일은 온통 국민뿐~🩷 국민이 주인인 나라, 12월 첫 주! 정리.zip",
       "publishedAt": "2026-12-06T00:51:09Z",
       "thumbnail": "https://i.ytimg.com/vi/DLRO0gAXEBI/mqdefault.jpg",
-      "viewCount": 19566,
-      "likeCount": 981,
+      "viewCount": 19845,
+      "likeCount": 982,
       "commentCount": 47
     },
     {
@@ -770,7 +826,7 @@
       "title": "지하철 5개 노선이 만나는 곳! 고양 대곡의 미래는?",
       "publishedAt": "2026-12-05T08:42:12Z",
       "thumbnail": "https://i.ytimg.com/vi/xgwtkIuifbM/mqdefault.jpg",
-      "viewCount": 5119,
+      "viewCount": 5188,
       "likeCount": 15,
       "commentCount": 1
     },
@@ -784,7 +840,7 @@
       "title": "최대 120mm 이상 많은 비, 강풍·풍랑 대비하세요 ⚠️ | 12월 5일 기상청이 알려드립니다 #shorts",
       "publishedAt": "2026-12-05T07:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/o6IdKg1UvhU/mqdefault.jpg",
-      "viewCount": 4760,
+      "viewCount": 4729,
       "likeCount": 52,
       "commentCount": 3
     },
@@ -798,9 +854,9 @@
       "title": "최대 120mm 이상 많은 비, 침수·강풍 주의⚠️다음 주까지 길게 이어지는 비🌧️ㅣ12월 5일(토) 기상청 수시 예보 브리핑",
       "publishedAt": "2026-12-05T05:02:37Z",
       "thumbnail": "https://i.ytimg.com/vi/-3tulJ13Ev4/mqdefault.jpg",
-      "viewCount": 58062,
+      "viewCount": 58139,
       "likeCount": 170,
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "group": "차관급",
@@ -840,23 +896,9 @@
       "title": "[LIVE] 🎥질병관리청장과 함께하는 보이는 라디오ㅣ승관 오네요 6회 ON-AIR",
       "publishedAt": "2026-12-04T19:09:37Z",
       "thumbnail": "https://i.ytimg.com/vi/rwVW2w7QMDg/mqdefault.jpg",
-      "viewCount": 1828,
+      "viewCount": 1830,
       "likeCount": 135,
       "commentCount": 9
-    },
-    {
-      "group": "장관급",
-      "channelName": "문화체육관광부",
-      "handle": "문화체육관광부",
-      "channelId": "UCXXA3M3rNQ1NTJZyUJOekPw",
-      "videoId": "GVbMWt8nwL8",
-      "videoUrl": "https://www.youtube.com/watch?v=GVbMWt8nwL8",
-      "title": "🎮 게임 속 세상이 현실로! 지스타 2026, 내년에 또 만나요! 👋",
-      "publishedAt": "2026-12-04T15:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/GVbMWt8nwL8/mqdefault.jpg",
-      "viewCount": 220,
-      "likeCount": 2,
-      "commentCount": 0
     },
     {
       "group": "장관급",
@@ -882,9 +924,9 @@
       "title": "[4K HDR] 우리 대한민국이 나아갈 길 | 제63회 무역의 날 기념식",
       "publishedAt": "2026-12-04T12:12:41Z",
       "thumbnail": "https://i.ytimg.com/vi/pr88vsyYTDA/mqdefault.jpg",
-      "viewCount": 33957,
-      "likeCount": 3186,
-      "commentCount": 413
+      "viewCount": 34030,
+      "likeCount": 3195,
+      "commentCount": 417
     },
     {
       "group": "장관급",
@@ -896,7 +938,7 @@
       "title": "12월 31일까지 Let’s Find Our Kevin ㅣ 문체부 다 홍보해드림",
       "publishedAt": "2026-12-04T10:46:04Z",
       "thumbnail": "https://i.ytimg.com/vi/3CGAaV8J2dQ/mqdefault.jpg",
-      "viewCount": 1133,
+      "viewCount": 1134,
       "likeCount": 17,
       "commentCount": 3
     },
@@ -910,9 +952,9 @@
       "title": "혼자가 아닌 함께 이겨내는 법｜피해자 무료법률지원",
       "publishedAt": "2026-12-04T09:57:58Z",
       "thumbnail": "https://i.ytimg.com/vi/uF5a3itCEcE/mqdefault.jpg",
-      "viewCount": 1116,
-      "likeCount": 295,
-      "commentCount": 610
+      "viewCount": 1121,
+      "likeCount": 297,
+      "commentCount": 615
     },
     {
       "group": "차관급",
@@ -952,8 +994,8 @@
       "title": "2027년 국가보훈부 예산 확정 | 7조 2,941억 원",
       "publishedAt": "2026-12-04T09:01:51Z",
       "thumbnail": "https://i.ytimg.com/vi/_b1ErhxPuZo/mqdefault.jpg",
-      "viewCount": 8120,
-      "likeCount": 60,
+      "viewCount": 8152,
+      "likeCount": 62,
       "commentCount": 14
     },
     {
@@ -966,7 +1008,7 @@
       "title": "[READY Korea]  국가적 산불재난, 더 빠르게 판단하고 더 빠르게 대응합니다 | 산불진화 통합훈련",
       "publishedAt": "2026-12-04T09:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/AuxAWLqe3RQ/mqdefault.jpg",
-      "viewCount": 384,
+      "viewCount": 385,
       "likeCount": 9,
       "commentCount": 0
     },
@@ -994,8 +1036,8 @@
       "title": "[제5차 개인정보 미래포럼] 발제 2. 데이터 이익공유제 구상안",
       "publishedAt": "2026-12-04T08:54:38Z",
       "thumbnail": "https://i.ytimg.com/vi/6SzDfAJeSd4/mqdefault.jpg",
-      "viewCount": 147,
-      "likeCount": 20,
+      "viewCount": 148,
+      "likeCount": 21,
       "commentCount": 0
     },
     {
@@ -1022,7 +1064,7 @@
       "title": "🔍 보이지 않아도 잡아낸다!",
       "publishedAt": "2026-12-04T08:50:18Z",
       "thumbnail": "https://i.ytimg.com/vi/KlPfENdWIr4/mqdefault.jpg",
-      "viewCount": 884,
+      "viewCount": 888,
       "likeCount": 14,
       "commentCount": 1
     },
@@ -1036,7 +1078,7 @@
       "title": "[제5차 개인정보 미래포럼] 발제 1. 인공지능 시대 개인정보 제도 혁신 방안",
       "publishedAt": "2026-12-04T08:45:32Z",
       "thumbnail": "https://i.ytimg.com/vi/g4xPB6aZvII/mqdefault.jpg",
-      "viewCount": 125,
+      "viewCount": 126,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1050,8 +1092,8 @@
       "title": "배경훈 부총리의 도전! 7대 SEED 프로젝트와 함께하는 달리기 게임 SEED RUN",
       "publishedAt": "2026-12-04T08:40:57Z",
       "thumbnail": "https://i.ytimg.com/vi/KijpfnvUhIo/mqdefault.jpg",
-      "viewCount": 47190,
-      "likeCount": 429,
+      "viewCount": 47911,
+      "likeCount": 435,
       "commentCount": 45
     },
     {
@@ -1078,8 +1120,8 @@
       "title": "👑 의심황후 : 의약품 심사 황후",
       "publishedAt": "2026-12-04T08:03:37Z",
       "thumbnail": "https://i.ytimg.com/vi/gaNVehgFIiA/mqdefault.jpg",
-      "viewCount": 42362,
-      "likeCount": 92,
+      "viewCount": 42578,
+      "likeCount": 91,
       "commentCount": 1
     },
     {
@@ -1092,8 +1134,8 @@
       "title": "보이스피싱 대포폰 조직 현장 검거 최초 공개 | 현장 POL커싱: 나쁜 놈은 끝까지 쫓는다 EP.1",
       "publishedAt": "2026-12-04T08:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/zMAAjj7TF4c/mqdefault.jpg",
-      "viewCount": 135139,
-      "likeCount": 835,
+      "viewCount": 135568,
+      "likeCount": 838,
       "commentCount": 83
     },
     {
@@ -1106,8 +1148,8 @@
       "title": "보이스피싱 조직 검거를 위한 카페 급습 작전! | 현장 POL커싱 EP.1",
       "publishedAt": "2026-12-04T08:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/eXWXEB1oBcM/mqdefault.jpg",
-      "viewCount": 127879,
-      "likeCount": 1116,
+      "viewCount": 128630,
+      "likeCount": 1120,
       "commentCount": 64
     },
     {
@@ -1120,7 +1162,7 @@
       "title": "[이곳에는 왜] 잘 사고, 잘 파는 무역",
       "publishedAt": "2026-12-04T07:58:20Z",
       "thumbnail": "https://i.ytimg.com/vi/Gkdi5bgj8Qk/mqdefault.jpg",
-      "viewCount": 667,
+      "viewCount": 668,
       "likeCount": 18,
       "commentCount": 1
     },
@@ -1162,8 +1204,8 @@
       "title": "100% 실제상황 l 제 취미요?",
       "publishedAt": "2026-12-04T07:30:31Z",
       "thumbnail": "https://i.ytimg.com/vi/l_QL58VrggM/mqdefault.jpg",
-      "viewCount": 676091,
-      "likeCount": 2119,
+      "viewCount": 678138,
+      "likeCount": 2125,
       "commentCount": 244
     },
     {
@@ -1176,8 +1218,8 @@
       "title": "수출의 온기가 국민 삶에 스며들 수 있게",
       "publishedAt": "2026-12-04T07:21:08Z",
       "thumbnail": "https://i.ytimg.com/vi/hPy_pw1_KJY/mqdefault.jpg",
-      "viewCount": 23150,
-      "likeCount": 4079,
+      "viewCount": 23192,
+      "likeCount": 4086,
       "commentCount": 282
     },
     {
@@ -1232,7 +1274,7 @@
       "title": "내 집은 그대로인데 세금은 매년 낸다고?! 재산세와 종부세, 보유세의 모든 것! #국세청 #보유세 #종합부동산세",
       "publishedAt": "2026-12-04T07:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/TWjQqsL8zBM/mqdefault.jpg",
-      "viewCount": 3215,
+      "viewCount": 3260,
       "likeCount": 16,
       "commentCount": 2
     },
@@ -1246,9 +1288,9 @@
       "title": "[4K HDR]  꺼지지 않는 ‘빛의 나라’로! | 제1회 국민주권의 날 기념식",
       "publishedAt": "2026-12-04T06:43:54Z",
       "thumbnail": "https://i.ytimg.com/vi/s_l2VRIpsNo/mqdefault.jpg",
-      "viewCount": 22504,
-      "likeCount": 2028,
-      "commentCount": 367
+      "viewCount": 22548,
+      "likeCount": 2031,
+      "commentCount": 369
     },
     {
       "group": "장관급",
@@ -1288,9 +1330,9 @@
       "title": "수출 1조 달러, 우리가 일궈낸 빛나는 성취✨",
       "publishedAt": "2026-12-04T06:02:19Z",
       "thumbnail": "https://i.ytimg.com/vi/__QpJ_OY6-k/mqdefault.jpg",
-      "viewCount": 18475,
-      "likeCount": 4122,
-      "commentCount": 297
+      "viewCount": 18492,
+      "likeCount": 4126,
+      "commentCount": 298
     },
     {
       "group": "차관급",
@@ -1316,7 +1358,7 @@
       "title": "[#국민소통] 12월 1주차 소속기관 현안업무 검토회의",
       "publishedAt": "2026-12-04T05:33:22Z",
       "thumbnail": "https://i.ytimg.com/vi/eIx3BJSanpM/mqdefault.jpg",
-      "viewCount": 1023,
+      "viewCount": 1025,
       "likeCount": 13,
       "commentCount": 0
     },
@@ -1372,8 +1414,8 @@
       "title": "레버를 당기는 순간! 바로 등장하는 이것!?😮 #이재명 #대통령 #이재명대통령 #무역의날 #KTV #이매진",
       "publishedAt": "2026-12-04T03:55:03Z",
       "thumbnail": "https://i.ytimg.com/vi/nz3aru_IdZA/mqdefault.jpg",
-      "viewCount": 8541,
-      "likeCount": 1643,
+      "viewCount": 8561,
+      "likeCount": 1649,
       "commentCount": 50
     },
     {
@@ -1386,8 +1428,8 @@
       "title": "달디달고달디단 수출 1조 달러🎉#이재명#대통령#이재명대통령#ktv#이매진",
       "publishedAt": "2026-12-04T03:33:24Z",
       "thumbnail": "https://i.ytimg.com/vi/rIBHKjcCOuY/mqdefault.jpg",
-      "viewCount": 7887,
-      "likeCount": 1914,
+      "viewCount": 7902,
+      "likeCount": 1918,
       "commentCount": 45
     },
     {
@@ -1400,7 +1442,7 @@
       "title": "내 집은 그대로인데 세금은 매년? 부부 공동명의가 유리할까?[택스시그널] #재산세 #종합부동산세 #부부공동명의",
       "publishedAt": "2026-12-04T03:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/wSEqd7V1hD0/mqdefault.jpg",
-      "viewCount": 651,
+      "viewCount": 659,
       "likeCount": 5,
       "commentCount": 1
     },
@@ -1428,8 +1470,8 @@
       "title": "제5차 국가철도망 계획 공청회",
       "publishedAt": "2026-12-04T02:42:49Z",
       "thumbnail": "https://i.ytimg.com/vi/pRo-OrAladI/mqdefault.jpg",
-      "viewCount": 90965,
-      "likeCount": 568,
+      "viewCount": 90994,
+      "likeCount": 569,
       "commentCount": 143
     },
     {
@@ -1470,8 +1512,8 @@
       "title": "2027 국민예산 무엇이 바뀔까?",
       "publishedAt": "2026-12-04T02:00:44Z",
       "thumbnail": "https://i.ytimg.com/vi/sAavr_VR4bU/mqdefault.jpg",
-      "viewCount": 396,
-      "likeCount": 9,
+      "viewCount": 400,
+      "likeCount": 10,
       "commentCount": 0
     },
     {
@@ -1498,7 +1540,7 @@
       "title": "국방부에 '신병'이 왔다!@??",
       "publishedAt": "2026-12-04T01:59:00Z",
       "thumbnail": "https://i.ytimg.com/vi/hO-IkXekdl8/mqdefault.jpg",
-      "viewCount": 7269,
+      "viewCount": 7271,
       "likeCount": 517,
       "commentCount": 8
     },
@@ -1512,7 +1554,7 @@
       "title": "휴대폰을 붙잡고도… 어디에 물어야할지 모를 땐? 📞110 (feat. 노을)",
       "publishedAt": "2026-12-04T01:40:39Z",
       "thumbnail": "https://i.ytimg.com/vi/oNvpP-pcZtY/mqdefault.jpg",
-      "viewCount": 86012,
+      "viewCount": 87363,
       "likeCount": 283,
       "commentCount": 6
     },
@@ -1526,8 +1568,8 @@
       "title": "(26.12.4.) 제63회 무역의 날 기념식｜함께 이룬 수출 1조 달러, 함께 여는 K-무역의 내일",
       "publishedAt": "2026-12-04T01:40:04Z",
       "thumbnail": "https://i.ytimg.com/vi/V6VQUWXX5_4/mqdefault.jpg",
-      "viewCount": 16068,
-      "likeCount": 1043,
+      "viewCount": 16106,
+      "likeCount": 1044,
       "commentCount": 46
     },
     {
@@ -1540,8 +1582,8 @@
       "title": "[#이재명 LIVE] 함께 이룬 수출 1조 달러, 함께 여는 K-무역의 내일 | 제63회 무역의 날 기념식",
       "publishedAt": "2026-12-04T01:39:57Z",
       "thumbnail": "https://i.ytimg.com/vi/BhjcMERsqrA/mqdefault.jpg",
-      "viewCount": 72650,
-      "likeCount": 6644,
+      "viewCount": 72690,
+      "likeCount": 6650,
       "commentCount": 534
     },
     {
@@ -1568,7 +1610,7 @@
       "title": "[월간법제] 법제처 12월 월간 업무회의",
       "publishedAt": "2026-12-04T01:26:35Z",
       "thumbnail": "https://i.ytimg.com/vi/8MWsWEeJ2j0/mqdefault.jpg?v=6b1216cb",
-      "viewCount": 113,
+      "viewCount": 138,
       "likeCount": 9,
       "commentCount": 0
     },
@@ -1610,7 +1652,7 @@
       "title": "국민의 안전을 지키는 제복, 그 현장을 찾아 감사를 전했습니다",
       "publishedAt": "2026-12-04T01:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/k8AJMfR0ASQ/mqdefault.jpg",
-      "viewCount": 2108,
+      "viewCount": 2121,
       "likeCount": 40,
       "commentCount": 2
     },
@@ -1638,7 +1680,7 @@
       "title": "천재만재 이선희 과장님 ✨ | 데이터처 사람들 6편",
       "publishedAt": "2026-12-04T01:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/x9yS6pKNbZM/mqdefault.jpg",
-      "viewCount": 7236,
+      "viewCount": 7314,
       "likeCount": 14,
       "commentCount": 4
     },
@@ -1680,7 +1722,7 @@
       "title": "마약과의 전면전, 반드시 끝을 보겠습니다",
       "publishedAt": "2026-12-03T23:50:08Z",
       "thumbnail": "https://i.ytimg.com/vi/WrUmUmBdg8U/mqdefault.jpg",
-      "viewCount": 710543,
+      "viewCount": 715418,
       "likeCount": 89,
       "commentCount": 14
     },
@@ -1694,8 +1736,8 @@
       "title": "​\"국민이 체감하는 행복\" 국민주권의 실현을 위해 달려온 이 대통령의 발자취✨️ #이재명#대통령#이재명대통령#ktv#이매진",
       "publishedAt": "2026-12-03T23:43:39Z",
       "thumbnail": "https://i.ytimg.com/vi/TuxiHniuNcQ/mqdefault.jpg",
-      "viewCount": 15333,
-      "likeCount": 751,
+      "viewCount": 15362,
+      "likeCount": 753,
       "commentCount": 50
     },
     {
@@ -1722,7 +1764,7 @@
       "title": "[커넥트:평화_사람을 만나는 시간]  2화 평화와 통일을 이야기하는 청년세대의 멘토",
       "publishedAt": "2026-12-03T16:15:11Z",
       "thumbnail": "https://i.ytimg.com/vi/ADyX3nHevKs/mqdefault.jpg",
-      "viewCount": 354,
+      "viewCount": 361,
       "likeCount": 4,
       "commentCount": 0
     },
@@ -1736,8 +1778,8 @@
       "title": "‘빛의 나라’ 대한민국으로 함께 갑시다",
       "publishedAt": "2026-12-03T15:27:04Z",
       "thumbnail": "https://i.ytimg.com/vi/TZKPl6T4fSA/mqdefault.jpg",
-      "viewCount": 38249,
-      "likeCount": 7377,
+      "viewCount": 38288,
+      "likeCount": 7378,
       "commentCount": 578
     },
     {
@@ -1750,9 +1792,9 @@
       "title": "대한민국을 어둠에서 구해내신, 위대한 국민 여러분께",
       "publishedAt": "2026-12-03T15:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/2W6QZXMLIGY/mqdefault.jpg",
-      "viewCount": 24485,
-      "likeCount": 6361,
-      "commentCount": 552
+      "viewCount": 24525,
+      "likeCount": 6363,
+      "commentCount": 553
     },
     {
       "group": "기타",
@@ -1764,8 +1806,8 @@
       "title": "✨이재명 대통령과 국민이 함께 보여주는 ‘빛의 혁명’ 퍼포먼스?!✨ #이재명 #대통령 #이재명대통령 #국민주권의날 #ktv #이매진",
       "publishedAt": "2026-12-03T14:54:48Z",
       "thumbnail": "https://i.ytimg.com/vi/dIPze2C_yOQ/mqdefault.jpg",
-      "viewCount": 16345,
-      "likeCount": 2383,
+      "viewCount": 16356,
+      "likeCount": 2385,
       "commentCount": 95
     },
     {
@@ -1792,8 +1834,8 @@
       "title": "국민이 일궈낸 빛나는 승리✨ '국민주권의 날' #이재명 #대통령 #이재명대통령 #국민주권의날 #ktv #이매진",
       "publishedAt": "2026-12-03T12:42:49Z",
       "thumbnail": "https://i.ytimg.com/vi/fGbaFgc6X9g/mqdefault.jpg",
-      "viewCount": 2129,
-      "likeCount": 396,
+      "viewCount": 2131,
+      "likeCount": 398,
       "commentCount": 22
     },
     {
@@ -1806,8 +1848,8 @@
       "title": "[#이재명 LIVE] 빛으로 지킨 국민주권, 국민이 주인인 나라로 | 제1회 국민주권의 날 기념식",
       "publishedAt": "2026-12-03T11:59:00Z",
       "thumbnail": "https://i.ytimg.com/vi/YR28p1jBE5M/mqdefault.jpg",
-      "viewCount": 251327,
-      "likeCount": 22689,
+      "viewCount": 251382,
+      "likeCount": 22690,
       "commentCount": 796
     },
     {
@@ -1820,8 +1862,8 @@
       "title": "(26.12.3.) 제1회 12·3 국민주권의 날 기념식｜빛으로 지킨 국민주권, 우리가 주인인 나라로",
       "publishedAt": "2026-12-03T11:51:37Z",
       "thumbnail": "https://i.ytimg.com/vi/Aqna0kqC8-o/mqdefault.jpg",
-      "viewCount": 34857,
-      "likeCount": 2249,
+      "viewCount": 34866,
+      "likeCount": 2250,
       "commentCount": 65
     },
     {
@@ -1876,8 +1918,8 @@
       "title": "제주도 푸른 밤, 2035 탄소중립의 섬을 그리다",
       "publishedAt": "2026-12-03T10:11:34Z",
       "thumbnail": "https://i.ytimg.com/vi/4qz6Mve9xI8/mqdefault.jpg",
-      "viewCount": 27687,
-      "likeCount": 265,
+      "viewCount": 27883,
+      "likeCount": 268,
       "commentCount": 1
     },
     {
@@ -1904,7 +1946,7 @@
       "title": "[돋보기] 필수의료 분야 전공의 등 수련수당 지급을 위한 다양한 방안 검토",
       "publishedAt": "2026-12-03T10:01:28Z",
       "thumbnail": "https://i.ytimg.com/vi/ZEeF_HYN6Rs/mqdefault.jpg",
-      "viewCount": 233,
+      "viewCount": 235,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1918,7 +1960,7 @@
       "title": "2027년 보건복지부 예산 153조 3,397억 원 확정! 내년에 뭐가 달라질까?",
       "publishedAt": "2026-12-03T09:54:25Z",
       "thumbnail": "https://i.ytimg.com/vi/xWOij1pVw8I/mqdefault.jpg",
-      "viewCount": 40568,
+      "viewCount": 40684,
       "likeCount": 85,
       "commentCount": 0
     },
@@ -1932,7 +1974,7 @@
       "title": "12월에 최대 60mm 겨울비? 낙엽 막힌 배수구 침수 비상 ⚠️ | 12월 3일 기상청이 알려드립니다 #shorts",
       "publishedAt": "2026-12-03T09:30:02Z",
       "thumbnail": "https://i.ytimg.com/vi/OdbBp06LT7A/mqdefault.jpg",
-      "viewCount": 5124,
+      "viewCount": 5108,
       "likeCount": 51,
       "commentCount": 3
     },
@@ -1946,7 +1988,7 @@
       "title": "청년 취업 지원·세금 감면 제도 정비, 정책을 만든 사람들 | 재정경제부 특별성과포상",
       "publishedAt": "2026-12-03T09:23:59Z",
       "thumbnail": "https://i.ytimg.com/vi/IfeksJV1sJQ/mqdefault.jpg",
-      "viewCount": 16428,
+      "viewCount": 16653,
       "likeCount": 10,
       "commentCount": 0
     },
@@ -1960,8 +2002,8 @@
       "title": "과기정통부의 새로운 친구, 상상&초월을 소개합니다!",
       "publishedAt": "2026-12-03T09:05:58Z",
       "thumbnail": "https://i.ytimg.com/vi/SWVttVM070s/mqdefault.jpg",
-      "viewCount": 55342,
-      "likeCount": 118,
+      "viewCount": 55569,
+      "likeCount": 120,
       "commentCount": 96
     },
     {
@@ -1974,7 +2016,7 @@
       "title": "(26.12.1.) 제51회 국무회의: 내 삶을 바꾸는 AI 추진성과 및 확산 방안",
       "publishedAt": "2026-12-03T09:04:01Z",
       "thumbnail": "https://i.ytimg.com/vi/Y5Xveg1lHHY/mqdefault.jpg",
-      "viewCount": 502,
+      "viewCount": 503,
       "likeCount": 10,
       "commentCount": 1
     },
@@ -2002,8 +2044,8 @@
       "title": "[🐯HO랑이 ] EP. 27 저 오늘 진짜 귀엽고 예쁜데 👉👈 호랑이 귀여워서 호숲 와졌어 | 무궁, 한, 도",
       "publishedAt": "2026-12-03T09:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/Zr3d1-pm8ug/mqdefault.jpg",
-      "viewCount": 14483,
-      "likeCount": 451,
+      "viewCount": 14489,
+      "likeCount": 452,
       "commentCount": 89
     },
     {
@@ -2016,8 +2058,8 @@
       "title": "'모두의 성장' 실현에 집중하겠습니다",
       "publishedAt": "2026-12-03T08:57:58Z",
       "thumbnail": "https://i.ytimg.com/vi/YYoh9jPFrFQ/mqdefault.jpg",
-      "viewCount": 18568,
-      "likeCount": 5407,
+      "viewCount": 18585,
+      "likeCount": 5413,
       "commentCount": 209
     },
     {
@@ -2100,8 +2142,8 @@
       "title": "위기를 기회로👌 이 대통령의 사이버 안보 체계 대응법! #이재명 #대통령 #이재명대통령 #수보회의 #KTV #이매진",
       "publishedAt": "2026-12-03T08:02:55Z",
       "thumbnail": "https://i.ytimg.com/vi/asO-mUi3C3o/mqdefault.jpg",
-      "viewCount": 2829,
-      "likeCount": 865,
+      "viewCount": 2833,
+      "likeCount": 868,
       "commentCount": 21
     },
     {
@@ -2114,7 +2156,7 @@
       "title": "한지가 유네스코에 등재되기까지, 그 뒤에 연구자가 있다고? 📜",
       "publishedAt": "2026-12-03T08:00:18Z",
       "thumbnail": "https://i.ytimg.com/vi/jITw6d3mBjk/mqdefault.jpg",
-      "viewCount": 546,
+      "viewCount": 547,
       "likeCount": 21,
       "commentCount": 0
     },
@@ -2128,7 +2170,7 @@
       "title": "헬스장 가격, 상담 전에 알 수 있을까? 체육시설 가격표시 점검 / ’26년 체육시설업 가격 등 표시의무 점검",
       "publishedAt": "2026-12-03T08:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/SbPLP0GoAv8/mqdefault.jpg",
-      "viewCount": 138,
+      "viewCount": 140,
       "likeCount": 4,
       "commentCount": 3
     },
@@ -2142,7 +2184,7 @@
       "title": "[북부대공의 최애는 과장영애입니다🌹] K-브랜드 수호를 위한 병맛 AI 로판 EP.3",
       "publishedAt": "2026-12-03T07:57:28Z",
       "thumbnail": "https://i.ytimg.com/vi/bcwzrtCTY6w/mqdefault.jpg",
-      "viewCount": 11447,
+      "viewCount": 11440,
       "likeCount": 263,
       "commentCount": 52
     },
@@ -2156,8 +2198,8 @@
       "title": "오늘은 국민주권의 날입니다",
       "publishedAt": "2026-12-03T07:55:54Z",
       "thumbnail": "https://i.ytimg.com/vi/YEzmW5ZMhyE/mqdefault.jpg",
-      "viewCount": 17637,
-      "likeCount": 4328,
+      "viewCount": 17642,
+      "likeCount": 4329,
       "commentCount": 328
     },
     {
@@ -2170,8 +2212,8 @@
       "title": "철통같은 사이버 보안 장성을 구축하겠습니다",
       "publishedAt": "2026-12-03T07:55:00Z",
       "thumbnail": "https://i.ytimg.com/vi/63-pTwEcAJs/mqdefault.jpg",
-      "viewCount": 13424,
-      "likeCount": 4315,
+      "viewCount": 13437,
+      "likeCount": 4318,
       "commentCount": 159
     },
     {
@@ -2212,7 +2254,7 @@
       "title": "국민주권정부 출범 이후,  대한민국의 재외공관은 어떻게 달라졌을까? | 2026년도 재외공관 업무보고",
       "publishedAt": "2026-12-03T07:03:30Z",
       "thumbnail": "https://i.ytimg.com/vi/BaQ_pe3obeY/mqdefault.jpg",
-      "viewCount": 301,
+      "viewCount": 302,
       "likeCount": 3,
       "commentCount": 1
     },
@@ -2254,7 +2296,7 @@
       "title": "산책하던 사람들의 시선이 한곳에 모인 이유는??😨",
       "publishedAt": "2026-12-03T06:45:39Z",
       "thumbnail": "https://i.ytimg.com/vi/TAedZ3-6zMc/mqdefault.jpg",
-      "viewCount": 1154293,
+      "viewCount": 1154359,
       "likeCount": 5959,
       "commentCount": 801
     },
@@ -2268,7 +2310,7 @@
       "title": "모두의 아이디어 최종 라운드",
       "publishedAt": "2026-12-03T06:41:39Z",
       "thumbnail": "https://i.ytimg.com/vi/GCTW_WkVyeI/mqdefault.jpg",
-      "viewCount": 1216,
+      "viewCount": 1215,
       "likeCount": 40,
       "commentCount": 1
     },
@@ -2310,8 +2352,8 @@
       "title": "강아지가 주인을 고발한 이유",
       "publishedAt": "2026-12-03T05:44:35Z",
       "thumbnail": "https://i.ytimg.com/vi/nGpV1llNUJw/mqdefault.jpg",
-      "viewCount": 910,
-      "likeCount": 21,
+      "viewCount": 916,
+      "likeCount": 20,
       "commentCount": 2
     },
     {
@@ -2338,7 +2380,7 @@
       "title": "한국의 식품안전 위기대응 경험, 아시아-태평양 국가들과 나누다!",
       "publishedAt": "2026-12-03T05:38:58Z",
       "thumbnail": "https://i.ytimg.com/vi/8n3DC_BEOYI/mqdefault.jpg",
-      "viewCount": 601,
+      "viewCount": 602,
       "likeCount": 9,
       "commentCount": 2
     },
@@ -2366,8 +2408,8 @@
       "title": "(26.12.3.) 제55차 대통령 주재 수석보좌관회의 모두발언",
       "publishedAt": "2026-12-03T05:12:12Z",
       "thumbnail": "https://i.ytimg.com/vi/XsI_zSa850o/mqdefault.jpg",
-      "viewCount": 19063,
-      "likeCount": 886,
+      "viewCount": 19078,
+      "likeCount": 888,
       "commentCount": 21
     },
     {
@@ -2408,7 +2450,7 @@
       "title": "13화 🔎 청년·성장동력·지방·교육인재! 미래대응기금이 고른 4대 분야",
       "publishedAt": "2026-12-03T04:42:05Z",
       "thumbnail": "https://i.ytimg.com/vi/jm2-xXKOZ5o/mqdefault.jpg",
-      "viewCount": 17723,
+      "viewCount": 17766,
       "likeCount": 45,
       "commentCount": 1
     },
@@ -2436,9 +2478,9 @@
       "title": "주말 많은 비 예상, 침수 주의하세요 ⚠️ 주말 및 다음 주 날씨 전망ㅣ12월 3일(목) 기상청 정례 예보 브리핑",
       "publishedAt": "2026-12-03T04:22:51Z",
       "thumbnail": "https://i.ytimg.com/vi/bqxx6mf-1Gg/mqdefault.jpg",
-      "viewCount": 118276,
+      "viewCount": 118346,
       "likeCount": 377,
-      "commentCount": 8
+      "commentCount": 9
     },
     {
       "group": "장관급",
@@ -2450,8 +2492,8 @@
       "title": "사랑의 온도탑에 나눔의 온기를 더하다 ❤️",
       "publishedAt": "2026-12-03T04:18:13Z",
       "thumbnail": "https://i.ytimg.com/vi/O-Ih7SgU6k4/mqdefault.jpg",
-      "viewCount": 28027,
-      "likeCount": 211,
+      "viewCount": 28351,
+      "likeCount": 210,
       "commentCount": 3
     },
     {
@@ -2478,7 +2520,7 @@
       "title": "[국민께 보고드립니다] 새만금 태양광 발전시설, 겨울철 안전사고 예방 총력!",
       "publishedAt": "2026-12-03T03:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/E9UOCN7YQHk/mqdefault.jpg",
-      "viewCount": 2531,
+      "viewCount": 2533,
       "likeCount": 48,
       "commentCount": 1
     },
@@ -2492,8 +2534,8 @@
       "title": "📢 2027년도 법제처 예산, 700억 원으로 확정!",
       "publishedAt": "2026-12-03T02:34:02Z",
       "thumbnail": "https://i.ytimg.com/vi/Qi8cCNolgzU/mqdefault.jpg",
-      "viewCount": 89063,
-      "likeCount": 806,
+      "viewCount": 89597,
+      "likeCount": 808,
       "commentCount": 5
     },
     {
@@ -2506,7 +2548,7 @@
       "title": "[국민께 보고드립니다] 고군산군도 새만금사업지역 80.8% 해제! 주민 불편 해소 기대",
       "publishedAt": "2026-12-03T02:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/a2TyFB0hXWg/mqdefault.jpg",
-      "viewCount": 2687,
+      "viewCount": 2692,
       "likeCount": 46,
       "commentCount": 1
     },
@@ -2548,8 +2590,8 @@
       "title": "“있어, 있어!” 마약 수색부터 검거까지 | 💥마약 사범 검거 현장 모음 파이널💥 18분 몰아보기 | 실제상황24",
       "publishedAt": "2026-12-03T02:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/kAM6lkpzD_s/mqdefault.jpg",
-      "viewCount": 144529,
-      "likeCount": 676,
+      "viewCount": 144654,
+      "likeCount": 678,
       "commentCount": 54
     },
     {
@@ -2590,9 +2632,9 @@
       "title": "누군가의 삶을 바꾸기 위해, 연구실 밖으로 나섰다",
       "publishedAt": "2026-12-03T01:15:56Z",
       "thumbnail": "https://i.ytimg.com/vi/J64OMJzn4Dg/mqdefault.jpg",
-      "viewCount": 38203,
-      "likeCount": 176,
-      "commentCount": 239
+      "viewCount": 38254,
+      "likeCount": 178,
+      "commentCount": 242
     },
     {
       "group": "차관급",
@@ -2604,7 +2646,7 @@
       "title": "집값만 준비하면 끝? 첫 내 집 마련 전 챙겨야 할 취득세[택스시그널] #취득세 #생애최초취득세감면 #내집마련",
       "publishedAt": "2026-12-03T01:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/s6K1J1Kzgrk/mqdefault.jpg",
-      "viewCount": 711,
+      "viewCount": 716,
       "likeCount": 8,
       "commentCount": 1
     },
@@ -2618,7 +2660,7 @@
       "title": "28세 백수, 면접 보러 갑니다!",
       "publishedAt": "2026-12-03T01:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/cluWgfFuobY/mqdefault.jpg",
-      "viewCount": 1387,
+      "viewCount": 1396,
       "likeCount": 13,
       "commentCount": 5
     },
@@ -2660,7 +2702,7 @@
       "title": "[국민께 보고드립니다] 새만금 RE100 산업단지, 대한민국 미래산업의 밑그림을 그리다!",
       "publishedAt": "2026-12-03T01:00:16Z",
       "thumbnail": "https://i.ytimg.com/vi/0icixyoZGk4/mqdefault.jpg",
-      "viewCount": 3038,
+      "viewCount": 3047,
       "likeCount": 48,
       "commentCount": 1
     },
@@ -2716,7 +2758,7 @@
       "title": "국군사관학교 창설 기본계획 수정안 쉽게 정리해드립니다.",
       "publishedAt": "2026-12-03T00:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/NDFeqRmTGVs/mqdefault.jpg",
-      "viewCount": 2133,
+      "viewCount": 2135,
       "likeCount": 14,
       "commentCount": 10
     },
@@ -2744,7 +2786,7 @@
       "title": "2026 체육발전유공 포상 및 제64회 대한민국체육상 전수식",
       "publishedAt": "2026-12-02T19:52:29Z",
       "thumbnail": "https://i.ytimg.com/vi/9ZsZTCw7LiM/mqdefault.jpg",
-      "viewCount": 986,
+      "viewCount": 988,
       "likeCount": 8,
       "commentCount": 1
     },
@@ -2772,7 +2814,7 @@
       "title": "[사이언스가 선을 넘을 때 EP.05] 남·북 내비게이션 합치면 딱 맞을까?",
       "publishedAt": "2026-12-02T09:53:21Z",
       "thumbnail": "https://i.ytimg.com/vi/-xV9gujviPU/mqdefault.jpg",
-      "viewCount": 19326,
+      "viewCount": 19367,
       "likeCount": 278,
       "commentCount": 514
     },
@@ -2786,7 +2828,7 @@
       "title": "아빠의 비밀",
       "publishedAt": "2026-12-02T09:51:13Z",
       "thumbnail": "https://i.ytimg.com/vi/K6FTuFdiajY/mqdefault.jpg",
-      "viewCount": 378,
+      "viewCount": 376,
       "likeCount": 20,
       "commentCount": 5
     },
@@ -2800,8 +2842,8 @@
       "title": "국가의 운명이 달라질 수도 있습니다",
       "publishedAt": "2026-12-02T09:49:39Z",
       "thumbnail": "https://i.ytimg.com/vi/vbIj1H5Wvns/mqdefault.jpg",
-      "viewCount": 17017,
-      "likeCount": 3113,
+      "viewCount": 17035,
+      "likeCount": 3116,
       "commentCount": 236
     },
     {
@@ -2870,7 +2912,7 @@
       "title": "어쩌다 새만금 기사님 EP.1 | 🚗 차장님이 직접 운전하는 만금카로 새만금 한 바퀴 돌았습니다",
       "publishedAt": "2026-12-02T09:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/lRx1slReuuU/mqdefault.jpg",
-      "viewCount": 9372,
+      "viewCount": 9373,
       "likeCount": 148,
       "commentCount": 7
     },
@@ -2898,8 +2940,8 @@
       "title": "국방 AX 거점에 많이 와 주세요(제발🙏)",
       "publishedAt": "2026-12-02T08:59:41Z",
       "thumbnail": "https://i.ytimg.com/vi/AAoV9CWV41A/mqdefault.jpg",
-      "viewCount": 49581,
-      "likeCount": 128,
+      "viewCount": 49738,
+      "likeCount": 129,
       "commentCount": 0
     },
     {
@@ -2912,7 +2954,7 @@
       "title": "자동차 카탈로그처럼 국방데이터를 한눈에?!",
       "publishedAt": "2026-12-02T08:55:14Z",
       "thumbnail": "https://i.ytimg.com/vi/KxMRw2zNcaU/mqdefault.jpg",
-      "viewCount": 49848,
+      "viewCount": 50088,
       "likeCount": 121,
       "commentCount": 1
     },
@@ -2926,8 +2968,8 @@
       "title": "뛰면서 인터뷰하는 MC의 진짜 체력 비결",
       "publishedAt": "2026-12-02T08:52:22Z",
       "thumbnail": "https://i.ytimg.com/vi/9F_IinD9bMI/mqdefault.jpg",
-      "viewCount": 42235,
-      "likeCount": 68,
+      "viewCount": 42483,
+      "likeCount": 69,
       "commentCount": 1
     },
     {
@@ -2940,7 +2982,7 @@
       "title": "마트에서 재료를 골라 AI 기술을 만든다?",
       "publishedAt": "2026-12-02T08:50:49Z",
       "thumbnail": "https://i.ytimg.com/vi/0bhybfsB76c/mqdefault.jpg",
-      "viewCount": 50582,
+      "viewCount": 50756,
       "likeCount": 99,
       "commentCount": 1
     },
@@ -2968,7 +3010,7 @@
       "title": "미혼앤비혼 이런저런ver.",
       "publishedAt": "2026-12-02T08:31:15Z",
       "thumbnail": "https://i.ytimg.com/vi/QO5UGhWWYDk/mqdefault.jpg",
-      "viewCount": 49539,
+      "viewCount": 49705,
       "likeCount": 94,
       "commentCount": 2
     },
@@ -2982,7 +3024,7 @@
       "title": "[이런저런🏃] 😱 ← 이거 제 이모지야~ 뛰기 싫어서 전화 안 받은 사람의 정체_X맨 아니고 AX맨?!!! | 대한민국 국방부",
       "publishedAt": "2026-12-02T08:28:24Z",
       "thumbnail": "https://i.ytimg.com/vi/l0Jynru6CRw/mqdefault.jpg",
-      "viewCount": 75863,
+      "viewCount": 76422,
       "likeCount": 14,
       "commentCount": 4
     },
@@ -2996,8 +3038,8 @@
       "title": "이런 건 알려야죠~🎉 해외에서도 돋보이는 대한민국의 활약👍 #이재명 #대통령 #이재명대통령 #재외공관업무보고 #ktv #이매진",
       "publishedAt": "2026-12-02T08:18:42Z",
       "thumbnail": "https://i.ytimg.com/vi/aCwxmSLNBso/mqdefault.jpg",
-      "viewCount": 5959,
-      "likeCount": 1564,
+      "viewCount": 5965,
+      "likeCount": 1565,
       "commentCount": 30
     },
     {
@@ -3038,8 +3080,8 @@
       "title": "재외공관, 무슨 일을 하냐고요?",
       "publishedAt": "2026-12-02T08:12:08Z",
       "thumbnail": "https://i.ytimg.com/vi/434hboc51uo/mqdefault.jpg",
-      "viewCount": 19769,
-      "likeCount": 4851,
+      "viewCount": 19783,
+      "likeCount": 4852,
       "commentCount": 182
     },
     {
@@ -3052,8 +3094,8 @@
       "title": "가스 배관 없는 아파트, 바닥난방도 전기로 합니다. 🏠",
       "publishedAt": "2026-12-02T08:06:34Z",
       "thumbnail": "https://i.ytimg.com/vi/jhXdrAgFpnA/mqdefault.jpg",
-      "viewCount": 38907,
-      "likeCount": 103,
+      "viewCount": 39099,
+      "likeCount": 105,
       "commentCount": 0
     },
     {
@@ -3066,7 +3108,7 @@
       "title": "마약 척결에 나선 스틱맨과 마초기 1편",
       "publishedAt": "2026-12-02T08:00:17Z",
       "thumbnail": "https://i.ytimg.com/vi/UyohPhJd7sg/mqdefault.jpg",
-      "viewCount": 704,
+      "viewCount": 706,
       "likeCount": 9,
       "commentCount": 3
     },
@@ -3080,7 +3122,7 @@
       "title": "병역판정검사, 1시간이면 끝나는 거 아니었어? 😱 | 뭘까요 시즌2 EP.14",
       "publishedAt": "2026-12-02T08:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/SKj8eUsw0oI/mqdefault.jpg",
-      "viewCount": 860,
+      "viewCount": 863,
       "likeCount": 7,
       "commentCount": 1
     },
@@ -3108,7 +3150,7 @@
       "title": "전기차 경쟁력 높인다! 자율주행·배터리부터 구매 부담 완화까지",
       "publishedAt": "2026-12-02T07:20:04Z",
       "thumbnail": "https://i.ytimg.com/vi/l4eFxogRs3U/mqdefault.jpg",
-      "viewCount": 40813,
+      "viewCount": 41121,
       "likeCount": 29,
       "commentCount": 7
     },
@@ -3164,7 +3206,7 @@
       "title": "\"암표, 이제 그만!\" 가수 로이킴이 전하는 메시지💬",
       "publishedAt": "2026-12-02T06:18:57Z",
       "thumbnail": "https://i.ytimg.com/vi/Rbqtml3VEYc/mqdefault.jpg",
-      "viewCount": 2015,
+      "viewCount": 2019,
       "likeCount": 61,
       "commentCount": 4
     },
@@ -3178,8 +3220,8 @@
       "title": "길라잡이? 전화번호? 모든 의견 접수👌❕ #이재명 #대통령 #이재명대통령 #재외공관업무보고 #ktv #이매진",
       "publishedAt": "2026-12-02T06:03:04Z",
       "thumbnail": "https://i.ytimg.com/vi/FdPWWpinuYo/mqdefault.jpg",
-      "viewCount": 6914,
-      "likeCount": 910,
+      "viewCount": 6918,
+      "likeCount": 911,
       "commentCount": 17
     },
     {
@@ -3277,7 +3319,7 @@
       "publishedAt": "2026-12-02T05:30:04Z",
       "thumbnail": "https://i.ytimg.com/vi/wxYI-xPmgPo/mqdefault.jpg",
       "viewCount": 2299,
-      "likeCount": 97,
+      "likeCount": 98,
       "commentCount": 8
     },
     {
@@ -3318,7 +3360,7 @@
       "title": "계속운전 기간, 왜 ‘수명만료일로부터 10년’일까? 🤔 | 계속운전 궁금증 EP.2",
       "publishedAt": "2026-12-02T05:00:39Z",
       "thumbnail": "https://i.ytimg.com/vi/qq2T5RKXsGg/mqdefault.jpg",
-      "viewCount": 262,
+      "viewCount": 263,
       "likeCount": 5,
       "commentCount": 1
     },
@@ -3374,8 +3416,8 @@
       "title": "혼자가 아닌 자립을 위해, 청년들의 이야기를 듣습니다! 🧡",
       "publishedAt": "2026-12-02T04:21:40Z",
       "thumbnail": "https://i.ytimg.com/vi/kCbkQU6r9kE/mqdefault.jpg",
-      "viewCount": 35402,
-      "likeCount": 137,
+      "viewCount": 35609,
+      "likeCount": 135,
       "commentCount": 0
     },
     {
@@ -3388,7 +3430,7 @@
       "title": "식량안보요원이 말하는 농부의 긍지와 자부심",
       "publishedAt": "2026-12-02T04:18:26Z",
       "thumbnail": "https://i.ytimg.com/vi/qP9r5a860kI/mqdefault.jpg",
-      "viewCount": 67683,
+      "viewCount": 67895,
       "likeCount": 456,
       "commentCount": 0
     },
@@ -3472,8 +3514,8 @@
       "title": "[#이재명 LIVE] 사상 최초 생중계! 팀코리아 × K-이니셔티브 | 재외공관 업무보고",
       "publishedAt": "2026-12-02T03:10:29Z",
       "thumbnail": "https://i.ytimg.com/vi/3FCO7CDH2tM/mqdefault.jpg",
-      "viewCount": 175958,
-      "likeCount": 11472,
+      "viewCount": 176011,
+      "likeCount": 11473,
       "commentCount": 465
     },
     {
@@ -3486,8 +3528,8 @@
       "title": "(26.12.2.) 2026년 재외공관 업무보고｜2026 팀코리아 x K-이니셔티브",
       "publishedAt": "2026-12-02T03:09:41Z",
       "thumbnail": "https://i.ytimg.com/vi/XdZbVlooEvU/mqdefault.jpg",
-      "viewCount": 28535,
-      "likeCount": 1027,
+      "viewCount": 28547,
+      "likeCount": 1028,
       "commentCount": 21
     },
     {
@@ -3514,8 +3556,8 @@
       "title": "새만금 RE100 산업단지, 청사진 나왔다! 새만금개발청·전북특별자치도 공동 추진",
       "publishedAt": "2026-12-02T02:14:22Z",
       "thumbnail": "https://i.ytimg.com/vi/Og9dP88v6_U/mqdefault.jpg",
-      "viewCount": 2906,
-      "likeCount": 58,
+      "viewCount": 2909,
+      "likeCount": 59,
       "commentCount": 7
     },
     {
@@ -3584,7 +3626,7 @@
       "title": "청년농부가 전하는 식탁 너머의 이야기 | 청년식탁 시즌2 행사 후 이야기",
       "publishedAt": "2026-12-02T01:10:35Z",
       "thumbnail": "https://i.ytimg.com/vi/VZIoBwEmzWQ/mqdefault.jpg",
-      "viewCount": 70057,
+      "viewCount": 70215,
       "likeCount": 271,
       "commentCount": 4
     },
@@ -3598,8 +3640,8 @@
       "title": "올해 연말정산, 달라진 공제 혜택 놓치지 마세요! 미리보기로 환급액 확인하기! #국세청 #연말정산 #연말정산미리보기",
       "publishedAt": "2026-12-02T01:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/_GRH8_78czQ/mqdefault.jpg",
-      "viewCount": 1447,
-      "likeCount": 12,
+      "viewCount": 1475,
+      "likeCount": 13,
       "commentCount": 1
     },
     {
@@ -3780,7 +3822,7 @@
       "title": "휴대폰 개통 과정에서 불공정 영업행위가 의심된다면? '이용자 참여 신고제'를 이용해 보세요!",
       "publishedAt": "2026-12-02T00:15:32Z",
       "thumbnail": "https://i.ytimg.com/vi/rMvRGcDyn5Q/mqdefault.jpg",
-      "viewCount": 290,
+      "viewCount": 293,
       "likeCount": 6,
       "commentCount": 1
     },
@@ -3794,8 +3836,8 @@
       "title": "402. 해커도 모르는 비밀 레시피, 개·꿀·팁!",
       "publishedAt": "2026-12-02T00:06:58Z",
       "thumbnail": "https://i.ytimg.com/vi/KrfbQukw2yw/mqdefault.jpg",
-      "viewCount": 219,
-      "likeCount": 21,
+      "viewCount": 231,
+      "likeCount": 22,
       "commentCount": 5
     },
     {
@@ -3990,7 +4032,7 @@
       "title": "388. 개인정보 보호 실천요령올바른 접근권한 관리 방법",
       "publishedAt": "2026-12-01T23:59:10Z",
       "thumbnail": "https://i.ytimg.com/vi/lFln5w-ZntY/mqdefault.jpg",
-      "viewCount": 166,
+      "viewCount": 167,
       "likeCount": 13,
       "commentCount": 1
     },
@@ -5068,7 +5110,7 @@
       "title": "[수소가 뭐길래? ⑩] 새만금이 수소산업에 주목하는 이유는? | 현대차그룹 9조 원 투자협약",
       "publishedAt": "2026-12-01T22:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/0QQKzucByFo/mqdefault.jpg",
-      "viewCount": 2837,
+      "viewCount": 2838,
       "likeCount": 42,
       "commentCount": 3
     },
@@ -5110,7 +5152,7 @@
       "title": "모두의 아이디어 최종 라운드",
       "publishedAt": "2026-12-01T19:18:40Z",
       "thumbnail": "https://i.ytimg.com/vi/pu2kG5avxAE/mqdefault.jpg",
-      "viewCount": 6210,
+      "viewCount": 6207,
       "likeCount": 104,
       "commentCount": 4
     },
@@ -5124,9 +5166,9 @@
       "title": "대구 월배시장 월매나 좋게요 #재명로그",
       "publishedAt": "2026-12-01T14:41:03Z",
       "thumbnail": "https://i.ytimg.com/vi/PhGp8wmspxY/mqdefault.jpg",
-      "viewCount": 98117,
-      "likeCount": 7825,
-      "commentCount": 892
+      "viewCount": 98131,
+      "likeCount": 7823,
+      "commentCount": 893
     },
     {
       "group": "기타",
@@ -5138,7 +5180,7 @@
       "title": "월배에서 만난 베이비👶🏻",
       "publishedAt": "2026-12-01T13:04:41Z",
       "thumbnail": "https://i.ytimg.com/vi/ePmqMVJNpwo/mqdefault.jpg",
-      "viewCount": 57368,
+      "viewCount": 57403,
       "likeCount": 8589,
       "commentCount": 506
     },
@@ -5152,8 +5194,8 @@
       "title": "저 같은 사람한테 파셔야지!",
       "publishedAt": "2026-12-01T13:04:22Z",
       "thumbnail": "https://i.ytimg.com/vi/lp0723I656Q/mqdefault.jpg",
-      "viewCount": 65170,
-      "likeCount": 9839,
+      "viewCount": 65193,
+      "likeCount": 9843,
       "commentCount": 539
     },
     {
@@ -5166,8 +5208,8 @@
       "title": "이거 제가 사는 겁니다",
       "publishedAt": "2026-12-01T13:04:03Z",
       "thumbnail": "https://i.ytimg.com/vi/KsjVes3GzlI/mqdefault.jpg",
-      "viewCount": 42414,
-      "likeCount": 6558,
+      "viewCount": 42426,
+      "likeCount": 6560,
       "commentCount": 257
     },
     {
@@ -5180,8 +5222,8 @@
       "title": "과메기 좋아해요🥰",
       "publishedAt": "2026-12-01T12:36:47Z",
       "thumbnail": "https://i.ytimg.com/vi/cLtVPh99ZYI/mqdefault.jpg",
-      "viewCount": 50358,
-      "likeCount": 6422,
+      "viewCount": 50376,
+      "likeCount": 6423,
       "commentCount": 257
     },
     {
@@ -5194,7 +5236,7 @@
       "title": "강정천사...😇",
       "publishedAt": "2026-12-01T12:36:26Z",
       "thumbnail": "https://i.ytimg.com/vi/QCnuquOXtBk/mqdefault.jpg",
-      "viewCount": 45650,
+      "viewCount": 45659,
       "likeCount": 6968,
       "commentCount": 291
     },
@@ -5208,7 +5250,7 @@
       "title": "대구에서 월배시장이 최초!",
       "publishedAt": "2026-12-01T12:35:34Z",
       "thumbnail": "https://i.ytimg.com/vi/H7wdmvKVdB0/mqdefault.jpg",
-      "viewCount": 46793,
+      "viewCount": 46800,
       "likeCount": 6057,
       "commentCount": 223
     },
@@ -5236,7 +5278,7 @@
       "title": "대구 월배신시장에서 만난 반가운 시민들🤳🏼여기는 ○○○이 유명하다고요~? #이재명 #대통령 #이재명대통령 #대구월배신시장 #ktv #이매진",
       "publishedAt": "2026-12-01T11:34:25Z",
       "thumbnail": "https://i.ytimg.com/vi/aa_5ZK181Gg/mqdefault.jpg",
-      "viewCount": 51177,
+      "viewCount": 51180,
       "likeCount": 4946,
       "commentCount": 209
     },
@@ -5250,8 +5292,8 @@
       "title": "함께 누리는 모두의 성장으로 대전환",
       "publishedAt": "2026-12-01T11:25:56Z",
       "thumbnail": "https://i.ytimg.com/vi/C0GTHu8xtdY/mqdefault.jpg",
-      "viewCount": 14571,
-      "likeCount": 4583,
+      "viewCount": 14575,
+      "likeCount": 4585,
       "commentCount": 214
     },
     {
@@ -5740,7 +5782,7 @@
       "title": "277. 일상 속 개인정보보호 실천 숫자쏭",
       "publishedAt": "2026-12-01T09:11:41Z",
       "thumbnail": "https://i.ytimg.com/vi/erNrohBLYSs/mqdefault.jpg",
-      "viewCount": 493,
+      "viewCount": 494,
       "likeCount": 55,
       "commentCount": 8
     },
@@ -5936,7 +5978,7 @@
       "title": "[산불완료] 경북 경주 강동면 산불, 4시간 5분 만에 주불 진화 완료!",
       "publishedAt": "2026-12-01T09:02:54Z",
       "thumbnail": "https://i.ytimg.com/vi/263o8r7ROq4/mqdefault.jpg",
-      "viewCount": 1418,
+      "viewCount": 1420,
       "likeCount": 28,
       "commentCount": 3
     },
@@ -5950,9 +5992,9 @@
       "title": "다음 환자분 들어오세요~ㅣ디스커버리:기후뷰 #야생동물",
       "publishedAt": "2026-12-01T09:02:44Z",
       "thumbnail": "https://i.ytimg.com/vi/GLHHfEhjwts/mqdefault.jpg",
-      "viewCount": 33643,
-      "likeCount": 223,
-      "commentCount": 507
+      "viewCount": 33697,
+      "likeCount": 224,
+      "commentCount": 512
     },
     {
       "group": "차관급",
@@ -6104,8 +6146,8 @@
       "title": "사회자랑 짠 거 아니죠? 대통령의 시선을 끈 울진군민의 ㅇㅇ?! #이재명#대통령#이재명대통령#ktv#이매진",
       "publishedAt": "2026-12-01T08:55:58Z",
       "thumbnail": "https://i.ytimg.com/vi/09krBfciEFg/mqdefault.jpg",
-      "viewCount": 8015,
-      "likeCount": 1164,
+      "viewCount": 8023,
+      "likeCount": 1165,
       "commentCount": 23
     },
     {
@@ -6132,7 +6174,7 @@
       "title": "D-1 재외공관 업무보고 최초 생중계!",
       "publishedAt": "2026-12-01T08:38:58Z",
       "thumbnail": "https://i.ytimg.com/vi/q9Rg7XYUgsw/mqdefault.jpg",
-      "viewCount": 19678,
+      "viewCount": 19679,
       "likeCount": 5301,
       "commentCount": 194
     },
@@ -6202,7 +6244,7 @@
       "title": "Policy for Peaceful Coexistence and Inter-Korean Human Rights Cooperation",
       "publishedAt": "2026-12-01T08:31:11Z",
       "thumbnail": "https://i.ytimg.com/vi/FfZUXFjatS4/mqdefault.jpg",
-      "viewCount": 649,
+      "viewCount": 650,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -6314,7 +6356,7 @@
       "title": "2026 하반기 평화공존 정책과 남북인권협력 국제회의",
       "publishedAt": "2026-12-01T08:26:10Z",
       "thumbnail": "https://i.ytimg.com/vi/T37h0DIr4nA/mqdefault.jpg",
-      "viewCount": 1173,
+      "viewCount": 1175,
       "likeCount": 12,
       "commentCount": 0
     },
@@ -6384,7 +6426,7 @@
       "title": "[#이재명 LIVE] 대구·경북의 미래를 열다 | 대구경북발전 시민간담회",
       "publishedAt": "2026-12-01T08:18:57Z",
       "thumbnail": "https://i.ytimg.com/vi/VLpYSEZ10oQ/mqdefault.jpg",
-      "viewCount": 106595,
+      "viewCount": 106615,
       "likeCount": 6512,
       "commentCount": 416
     },
@@ -6398,7 +6440,7 @@
       "title": "[금연구독 PLUS] 병의원 금연치료 - 금연닥터 안피고",
       "publishedAt": "2026-12-01T08:18:35Z",
       "thumbnail": "https://i.ytimg.com/vi/QiPBmWQYXTs/mqdefault.jpg",
-      "viewCount": 413,
+      "viewCount": 412,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -6426,7 +6468,7 @@
       "title": "[금연구독 PLUS] 보건소 금연클리닉 - 가자, 보건소로!",
       "publishedAt": "2026-12-01T08:17:44Z",
       "thumbnail": "https://i.ytimg.com/vi/2mE6-8A76ow/mqdefault.jpg",
-      "viewCount": 303,
+      "viewCount": 302,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -6496,7 +6538,7 @@
       "title": "군대 가려고 검사받았는데… 뜻밖의 사실을 알게 됐다?! 😱",
       "publishedAt": "2026-12-01T08:00:16Z",
       "thumbnail": "https://i.ytimg.com/vi/Ruh2sBmcaPM/mqdefault.jpg",
-      "viewCount": 900,
+      "viewCount": 901,
       "likeCount": 15,
       "commentCount": 5
     },
@@ -6524,7 +6566,7 @@
       "title": "임금체계 개편, 왜 필요할까? 부총리가 찾은 노사협력 현장",
       "publishedAt": "2026-12-01T08:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/3oKzCIncB2Q/mqdefault.jpg",
-      "viewCount": 32921,
+      "viewCount": 33000,
       "likeCount": 13,
       "commentCount": 2
     },
@@ -6650,8 +6692,8 @@
       "title": "작은 나눔, 누군가에게는 큰 용기가 됩니다 ㅣ 2026 기부・나눔단체 초청행사",
       "publishedAt": "2026-12-01T07:03:16Z",
       "thumbnail": "https://i.ytimg.com/vi/DP2yZr3PJKs/mqdefault.jpg",
-      "viewCount": 17752,
-      "likeCount": 2122,
+      "viewCount": 17766,
+      "likeCount": 2124,
       "commentCount": 152
     },
     {
@@ -6664,7 +6706,7 @@
       "title": "[수소가 뭐길래? ⑨] 수소경제는 왜 필요할까? | 미래 산업과 에너지 전환의 핵심",
       "publishedAt": "2026-12-01T07:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/1xQ2syktzBU/mqdefault.jpg",
-      "viewCount": 2330,
+      "viewCount": 2331,
       "likeCount": 47,
       "commentCount": 1
     },
@@ -6720,8 +6762,8 @@
       "title": "오늘의 추천 댓글 : 국무회의 라이브 아주 ○○○! #이재명 #대통령 #이재명대통령 #국무회의 #ktv #이매진",
       "publishedAt": "2026-12-01T06:45:14Z",
       "thumbnail": "https://i.ytimg.com/vi/Sc9psWzHXSM/mqdefault.jpg",
-      "viewCount": 15455,
-      "likeCount": 2169,
+      "viewCount": 15456,
+      "likeCount": 2170,
       "commentCount": 43
     },
     {
@@ -6832,7 +6874,7 @@
       "title": "더 따뜻해지는 사회를 만들겠습니다",
       "publishedAt": "2026-12-01T05:39:40Z",
       "thumbnail": "https://i.ytimg.com/vi/ZgSYzh4_xXo/mqdefault.jpg",
-      "viewCount": 14176,
+      "viewCount": 14177,
       "likeCount": 3922,
       "commentCount": 175
     },
@@ -6860,7 +6902,7 @@
       "title": "겨울 식중독 노로바이러스🤢 예방수칙 꼭 지켜주세요!",
       "publishedAt": "2026-12-01T05:04:56Z",
       "thumbnail": "https://i.ytimg.com/vi/C61orKrg-5g/mqdefault.jpg",
-      "viewCount": 1700,
+      "viewCount": 1708,
       "likeCount": 13,
       "commentCount": 2
     },
@@ -6874,7 +6916,7 @@
       "title": "질문의 늪, 국민 안전은 철저하고 세심하게 살핀다! #이재명#대통령#이재명대통령#ktv#이매진",
       "publishedAt": "2026-12-01T05:04:07Z",
       "thumbnail": "https://i.ytimg.com/vi/NghX3Kj--Do/mqdefault.jpg",
-      "viewCount": 5758,
+      "viewCount": 5763,
       "likeCount": 1386,
       "commentCount": 32
     },
@@ -6888,8 +6930,8 @@
       "title": "함께 만드는 폭력없는 성평등한 사회✨",
       "publishedAt": "2026-12-01T05:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/D0orQSyEOyo/mqdefault.jpg",
-      "viewCount": 54716,
-      "likeCount": 453,
+      "viewCount": 54982,
+      "likeCount": 456,
       "commentCount": 1
     },
     {
@@ -6930,7 +6972,7 @@
       "title": "의무지출 구조개혁 포함, 중장기 재정건전성 관리에 만전 📊",
       "publishedAt": "2026-12-01T04:45:39Z",
       "thumbnail": "https://i.ytimg.com/vi/rkqU78vGat0/mqdefault.jpg",
-      "viewCount": 1482,
+      "viewCount": 1496,
       "likeCount": 5,
       "commentCount": 0
     },
@@ -7070,7 +7112,7 @@
       "title": "[#이재명 LIVE] 국민의 삶을 위협하는 모든 요소에 대비하겠습니다 | 제51회 국무회의",
       "publishedAt": "2026-12-01T03:08:32Z",
       "thumbnail": "https://i.ytimg.com/vi/KERFAA2Yxyg/mqdefault.jpg",
-      "viewCount": 121018,
+      "viewCount": 121046,
       "likeCount": 8803,
       "commentCount": 273
     },
@@ -7098,7 +7140,7 @@
       "title": "꿈꾸던 공무원이 되었나요?",
       "publishedAt": "2026-12-01T02:45:34Z",
       "thumbnail": "https://i.ytimg.com/vi/FlnWMdVxALA/mqdefault.jpg",
-      "viewCount": 1176,
+      "viewCount": 1175,
       "likeCount": 17,
       "commentCount": 3
     },
@@ -7140,7 +7182,7 @@
       "title": "부전~마산 복선전철, 개통에 속도를 높이다",
       "publishedAt": "2026-12-01T02:05:10Z",
       "thumbnail": "https://i.ytimg.com/vi/_Dt01asfBP0/mqdefault.jpg",
-      "viewCount": 1243,
+      "viewCount": 1244,
       "likeCount": 22,
       "commentCount": 2
     },
@@ -7154,7 +7196,7 @@
       "title": "부전~마산 복선전철, 더 빠른 개통을 위해",
       "publishedAt": "2026-12-01T02:05:03Z",
       "thumbnail": "https://i.ytimg.com/vi/E0_1S-HFtgE/mqdefault.jpg",
-      "viewCount": 11787,
+      "viewCount": 11818,
       "likeCount": 76,
       "commentCount": 55
     },
@@ -7168,8 +7210,8 @@
       "title": "[대통령 풀영상] 12월 첫 일정! 이 대통령 내외가 전하는 따뜻한 나눔의 자리 #이재명#대통령#김혜경여사#나눔#풀영상#ktv#이매진",
       "publishedAt": "2026-12-01T02:04:04Z",
       "thumbnail": "https://i.ytimg.com/vi/WR6UKX7ubcw/mqdefault.jpg",
-      "viewCount": 41243,
-      "likeCount": 2850,
+      "viewCount": 41249,
+      "likeCount": 2851,
       "commentCount": 101
     },
     {
@@ -7196,7 +7238,7 @@
       "title": "생산단계 축산물(도축장) 위생 안전의 시작, 스마트 HACCP",
       "publishedAt": "2026-12-01T01:39:39Z",
       "thumbnail": "https://i.ytimg.com/vi/Jn9sQrwWfzU/mqdefault.jpg",
-      "viewCount": 398,
+      "viewCount": 401,
       "likeCount": 7,
       "commentCount": 1
     },
@@ -7238,7 +7280,7 @@
       "title": "식품안전나라 미어로 관찰일지",
       "publishedAt": "2026-12-01T01:09:55Z",
       "thumbnail": "https://i.ytimg.com/vi/z-81xmlcvTQ/mqdefault.jpg",
-      "viewCount": 17089,
+      "viewCount": 17090,
       "likeCount": 3,
       "commentCount": 0
     },
@@ -7350,7 +7392,7 @@
       "title": "[풀버전] 춘추관 오픈라운지 기자간담회",
       "publishedAt": "2026-12-01T00:03:44Z",
       "thumbnail": "https://i.ytimg.com/vi/6-5goE0MrRQ/mqdefault.jpg",
-      "viewCount": 14712,
+      "viewCount": 14728,
       "likeCount": 1666,
       "commentCount": 182
     },
@@ -7364,7 +7406,7 @@
       "title": "[Check-in : sup] 여섯 번째 숲🌿 국립낙안민속자연휴양림",
       "publishedAt": "2026-11-30T21:25:02Z",
       "thumbnail": "https://i.ytimg.com/vi/Y7lVgd3Y_-g/mqdefault.jpg",
-      "viewCount": 9924,
+      "viewCount": 9923,
       "likeCount": 17,
       "commentCount": 0
     },
@@ -7392,7 +7434,7 @@
       "title": "[대통령 풀영상] 무려 2시간! 추가 촬영본 모두 제공! 이재명 대통령 출입기자단 간담회 풀영상. 이매진에서 처음부터 끝까지 죽!~ #이재명#대통령#출입기자단#간담회#풀영상",
       "publishedAt": "2026-11-30T15:06:09Z",
       "thumbnail": "https://i.ytimg.com/vi/gLyWk5M0zo4/mqdefault.jpg",
-      "viewCount": 17698,
+      "viewCount": 17702,
       "likeCount": 1073,
       "commentCount": 66
     },
@@ -7434,8 +7476,8 @@
       "title": "[명言명心] 대통령 할아버지에게 보낸 편지. '치료 걱정 없이 건강하게 크면 좋겠어요.' 그리고 이 대통령의 초대장. '우리 일단 만나자' 소중한 만남이 성사된 날의 이야기",
       "publishedAt": "2026-11-30T10:06:17Z",
       "thumbnail": "https://i.ytimg.com/vi/Gfxd9qsDp1c/mqdefault.jpg",
-      "viewCount": 34715,
-      "likeCount": 1504,
+      "viewCount": 34722,
+      "likeCount": 1505,
       "commentCount": 80
     },
     {
@@ -7448,7 +7490,7 @@
       "title": "수요일 수요일 낮에 with B1A4 | 2회 다시보기 (FULL)",
       "publishedAt": "2026-11-30T10:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/2POXrsFaVRA/mqdefault.jpg",
-      "viewCount": 2705,
+      "viewCount": 2713,
       "likeCount": 130,
       "commentCount": 9
     },
@@ -7490,7 +7532,7 @@
       "title": "[EVENT] LV.3까지 풀 수 있나요? 🧩",
       "publishedAt": "2026-11-30T09:15:02Z",
       "thumbnail": "https://i.ytimg.com/vi/Utw9ym0Orm0/mqdefault.jpg",
-      "viewCount": 4139,
+      "viewCount": 4140,
       "likeCount": 452,
       "commentCount": 984
     },
@@ -7504,8 +7546,8 @@
       "title": "마약 제로 대한민국을 향하여",
       "publishedAt": "2026-11-30T09:13:33Z",
       "thumbnail": "https://i.ytimg.com/vi/cL3nr6n_NKU/mqdefault.jpg",
-      "viewCount": 21856,
-      "likeCount": 5458,
+      "viewCount": 21859,
+      "likeCount": 5459,
       "commentCount": 370
     },
     {
@@ -7532,9 +7574,9 @@
       "title": "동생을 챙기던 형이 쓰러진 이유는?🥶🪵",
       "publishedAt": "2026-11-30T08:42:42Z",
       "thumbnail": "https://i.ytimg.com/vi/L6VAQzfNIu8/mqdefault.jpg",
-      "viewCount": 137859,
-      "likeCount": 588,
-      "commentCount": 292
+      "viewCount": 138076,
+      "likeCount": 587,
+      "commentCount": 294
     },
     {
       "group": "기타",
@@ -7588,7 +7630,7 @@
       "title": "중대장은 오늘 AI에게 실망했다 🤖",
       "publishedAt": "2026-11-30T08:19:11Z",
       "thumbnail": "https://i.ytimg.com/vi/gj1FTmGRffI/mqdefault.jpg",
-      "viewCount": 111241,
+      "viewCount": 111243,
       "likeCount": 181,
       "commentCount": 18
     },
@@ -7714,9 +7756,9 @@
       "title": "#이벤트 [성장일기X감기찬] 9부. 감기는 걸리지 말고, 노래로만 들으세요!",
       "publishedAt": "2026-11-30T08:04:53Z",
       "thumbnail": "https://i.ytimg.com/vi/wYHRL2E_cR4/mqdefault.jpg",
-      "viewCount": 319630,
-      "likeCount": 572,
-      "commentCount": 1739
+      "viewCount": 320217,
+      "likeCount": 575,
+      "commentCount": 1765
     },
     {
       "group": "차관급",
@@ -7798,7 +7840,7 @@
       "title": "20년 입찰담합부터 축제 숙소 200% 배상안까지 | 공정 키워드 뉴스11",
       "publishedAt": "2026-11-30T08:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/swTXP9fINfU/mqdefault.jpg",
-      "viewCount": 281,
+      "viewCount": 282,
       "likeCount": 8,
       "commentCount": 5
     },
@@ -7882,7 +7924,7 @@
       "title": "가을 단풍으로 물감을 만들면?",
       "publishedAt": "2026-11-30T07:17:48Z",
       "thumbnail": "https://i.ytimg.com/vi/FeinVy33ze8/mqdefault.jpg",
-      "viewCount": 11243,
+      "viewCount": 11255,
       "likeCount": 461,
       "commentCount": 12
     },
@@ -7980,8 +8022,8 @@
       "title": "우리 손기술, 세계 2위라고?🥇 기능올림픽에서 제대로 일냈다!",
       "publishedAt": "2026-11-30T06:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/rjNcdxCH-MY/mqdefault.jpg",
-      "viewCount": 162266,
-      "likeCount": 164,
+      "viewCount": 163073,
+      "likeCount": 165,
       "commentCount": 204
     },
     {
@@ -8008,8 +8050,8 @@
       "title": "친환경 히어로가 알려주는 친환경농업직불제 지키는 법",
       "publishedAt": "2026-11-30T05:22:05Z",
       "thumbnail": "https://i.ytimg.com/vi/kALTb4ESC2w/mqdefault.jpg",
-      "viewCount": 70495,
-      "likeCount": 440,
+      "viewCount": 70554,
+      "likeCount": 441,
       "commentCount": 0
     },
     {
@@ -8022,7 +8064,7 @@
       "title": "블루베리 농부의 숨겨진 직업, 지구를 지키는 '친환경 히어로'｜농부의 이중생활 EP.1",
       "publishedAt": "2026-11-30T05:19:09Z",
       "thumbnail": "https://i.ytimg.com/vi/-uMYHhV2qRk/mqdefault.jpg",
-      "viewCount": 9724,
+      "viewCount": 9846,
       "likeCount": 11,
       "commentCount": 2
     },
@@ -8162,7 +8204,7 @@
       "title": "(26.11.30.) 국민안전플러스 프로젝트 관련 김성완 대변인 브리핑",
       "publishedAt": "2026-11-30T01:43:28Z",
       "thumbnail": "https://i.ytimg.com/vi/B_2ylWROO7w/mqdefault.jpg",
-      "viewCount": 17431,
+      "viewCount": 17435,
       "likeCount": 876,
       "commentCount": 32
     },
@@ -8176,8 +8218,8 @@
       "title": "“정부 지원사업입니다” 이 말부터 의심하세요!🚨",
       "publishedAt": "2026-11-30T01:37:10Z",
       "thumbnail": "https://i.ytimg.com/vi/6bIf_rwvEZw/mqdefault.jpg",
-      "viewCount": 105636,
-      "likeCount": 792,
+      "viewCount": 105957,
+      "likeCount": 794,
       "commentCount": 3
     },
     {
@@ -8288,8 +8330,8 @@
       "title": "[대통령 풀영상] 여러분 등산 한번 가시죠~ 이재명 대통령 기자단 산행 즉석 간담회 및 춘추관 기자 간담회 풀영상.#이재명#대통령#기자단#간담회#산행#풀영상#이매진",
       "publishedAt": "2026-11-29T08:59:03Z",
       "thumbnail": "https://i.ytimg.com/vi/1D2WczyMIV8/mqdefault.jpg",
-      "viewCount": 145636,
-      "likeCount": 8108,
+      "viewCount": 145639,
+      "likeCount": 8107,
       "commentCount": 509
     },
     {
@@ -8302,7 +8344,7 @@
       "title": "북악산 자만추",
       "publishedAt": "2026-11-29T08:34:44Z",
       "thumbnail": "https://i.ytimg.com/vi/MRt7Chs-ReE/mqdefault.jpg",
-      "viewCount": 81550,
+      "viewCount": 81555,
       "likeCount": 11659,
       "commentCount": 539
     },
@@ -8344,8 +8386,8 @@
       "title": "이게 뭐지?",
       "publishedAt": "2026-11-29T08:33:52Z",
       "thumbnail": "https://i.ytimg.com/vi/AlGC18XuonU/mqdefault.jpg",
-      "viewCount": 62669,
-      "likeCount": 9756,
+      "viewCount": 62676,
+      "likeCount": 9755,
       "commentCount": 325
     },
     {
@@ -8400,8 +8442,8 @@
       "title": "북악산에 대통령 출몰(?)",
       "publishedAt": "2026-11-29T08:29:34Z",
       "thumbnail": "https://i.ytimg.com/vi/9a9rFWBySKM/mqdefault.jpg",
-      "viewCount": 92645,
-      "likeCount": 9555,
+      "viewCount": 92658,
+      "likeCount": 9556,
       "commentCount": 243
     },
     {
@@ -8470,7 +8512,7 @@
       "title": "[잼's week] 이 대통령의 일주일은 국민 사랑으로 가~득🩷🫶. 11월 마지막 주! 이매진에서 정리했잼.zip🗂️",
       "publishedAt": "2026-11-29T02:17:33Z",
       "thumbnail": "https://i.ytimg.com/vi/g0cQTjretZ0/mqdefault.jpg",
-      "viewCount": 21647,
+      "viewCount": 21650,
       "likeCount": 981,
       "commentCount": 56
     },
@@ -8512,8 +8554,8 @@
       "title": "주문하신 주문진시장 재명로그 나왔습니다 🦑",
       "publishedAt": "2026-11-28T13:53:19Z",
       "thumbnail": "https://i.ytimg.com/vi/jv1uVC4JNew/mqdefault.jpg",
-      "viewCount": 100909,
-      "likeCount": 8322,
+      "viewCount": 100912,
+      "likeCount": 8321,
       "commentCount": 640
     },
     {
@@ -8526,7 +8568,7 @@
       "title": "가뭄 대비, 직접 살피겠습니다",
       "publishedAt": "2026-11-28T11:45:49Z",
       "thumbnail": "https://i.ytimg.com/vi/HqPsE1rEJcs/mqdefault.jpg",
-      "viewCount": 26128,
+      "viewCount": 26129,
       "likeCount": 3731,
       "commentCount": 179
     },
@@ -8624,8 +8666,8 @@
       "title": "저도 사진 찍어주세요",
       "publishedAt": "2026-11-28T09:16:37Z",
       "thumbnail": "https://i.ytimg.com/vi/qRgnH4eP-R8/mqdefault.jpg",
-      "viewCount": 39913,
-      "likeCount": 8185,
+      "viewCount": 39914,
+      "likeCount": 8184,
       "commentCount": 363
     },
     {
@@ -8652,7 +8694,7 @@
       "title": "내일을 환히 비출 AI데이터센터✨",
       "publishedAt": "2026-11-28T07:54:38Z",
       "thumbnail": "https://i.ytimg.com/vi/adUPpwx-CKU/mqdefault.jpg",
-      "viewCount": 33155,
+      "viewCount": 33157,
       "likeCount": 6819,
       "commentCount": 292
     },
@@ -8667,7 +8709,7 @@
       "publishedAt": "2026-11-28T07:52:15Z",
       "thumbnail": "https://i.ytimg.com/vi/aDJRT3lGizQ/mqdefault.jpg",
       "viewCount": 32766,
-      "likeCount": 9014,
+      "likeCount": 9015,
       "commentCount": 327
     },
     {
@@ -8680,7 +8722,7 @@
       "title": "TV 속 대통령님이 내 눈앞에?!😁#이재명#대통령#이재명대통령#ktv#이매진",
       "publishedAt": "2026-11-28T05:09:19Z",
       "thumbnail": "https://i.ytimg.com/vi/44f03zqnSVA/mqdefault.jpg",
-      "viewCount": 12859,
+      "viewCount": 12858,
       "likeCount": 2009,
       "commentCount": 35
     },
@@ -8708,7 +8750,7 @@
       "title": "(26.11.28.) 동해 GS AI 데이터센터 착공식｜대한민국 AI 데이터센터, 동해에서 떠오르다",
       "publishedAt": "2026-11-28T03:02:12Z",
       "thumbnail": "https://i.ytimg.com/vi/hSEWrge-SY8/mqdefault.jpg",
-      "viewCount": 18509,
+      "viewCount": 18511,
       "likeCount": 1458,
       "commentCount": 51
     },
@@ -8722,9 +8764,9 @@
       "title": "올겨울 따뜻할까, 기습 한파 올까? (26년 12월~27년 2월 겨울 날씨 전망)❄️| 기상청이 알려드립니다",
       "publishedAt": "2026-11-28T02:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/n7jLxGTm8dY/mqdefault.jpg",
-      "viewCount": 445696,
+      "viewCount": 445811,
       "likeCount": 1243,
-      "commentCount": 129
+      "commentCount": 130
     },
     {
       "group": "차관급",
@@ -8946,7 +8988,7 @@
       "title": "이렇게 재밌는 거 왜 아무도 안 알려줌? WHY DID NOBODY TELL ME THIS WAS SO FUN?! | 문체부 다 홍보해 드림",
       "publishedAt": "2026-11-27T09:05:08Z",
       "thumbnail": "https://i.ytimg.com/vi/C_7Dqm4yXpY/mqdefault.jpg",
-      "viewCount": 7230,
+      "viewCount": 7261,
       "likeCount": 195,
       "commentCount": 255
     },
@@ -9618,8 +9660,8 @@
       "title": "100% 실제상황 l 고속도로 정체를 뚫어라",
       "publishedAt": "2026-11-27T07:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/oYxQZpiyfdM/mqdefault.jpg",
-      "viewCount": 384206,
-      "likeCount": 2125,
+      "viewCount": 384309,
+      "likeCount": 2126,
       "commentCount": 216
     },
     {
@@ -9702,7 +9744,7 @@
       "title": "똑똑! 안전 배달 왔습니다~! 📦🚨",
       "publishedAt": "2026-11-27T05:45:52Z",
       "thumbnail": "https://i.ytimg.com/vi/f2tJbNE9Anc/mqdefault.jpg",
-      "viewCount": 705887,
+      "viewCount": 705890,
       "likeCount": 2922,
       "commentCount": 20
     },
@@ -9716,7 +9758,7 @@
       "title": "[이벤트] 똑똑! 안전 배달 왔습니다~! 📦🚨",
       "publishedAt": "2026-11-27T05:45:46Z",
       "thumbnail": "https://i.ytimg.com/vi/_G8tVHVrz-0/mqdefault.jpg",
-      "viewCount": 549703,
+      "viewCount": 549704,
       "likeCount": 873,
       "commentCount": 1619
     },
@@ -9730,8 +9772,8 @@
       "title": "11월 27일부터 AI 가짜 전문가 추천 광고 금지! 🚨",
       "publishedAt": "2026-11-27T05:19:55Z",
       "thumbnail": "https://i.ytimg.com/vi/VPjV3DMalzE/mqdefault.jpg",
-      "viewCount": 1909147,
-      "likeCount": 1043,
+      "viewCount": 1910482,
+      "likeCount": 1044,
       "commentCount": 4
     },
     {
@@ -9772,7 +9814,7 @@
       "title": "모두가 기회와 권리를 보장받는 '성평등한 일터'를 위해 💼✨",
       "publishedAt": "2026-11-27T05:00:18Z",
       "thumbnail": "https://i.ytimg.com/vi/KyGTFQT6zbM/mqdefault.jpg",
-      "viewCount": 22273,
+      "viewCount": 22372,
       "likeCount": 92,
       "commentCount": 3
     },
@@ -9954,7 +9996,7 @@
       "title": "2026년 제3회 통계아카데미 2부",
       "publishedAt": "2026-11-27T00:27:14Z",
       "thumbnail": "https://i.ytimg.com/vi/uZaqbyAV46g/mqdefault.jpg",
-      "viewCount": 291,
+      "viewCount": 292,
       "likeCount": 5,
       "commentCount": 1
     },
@@ -9996,8 +10038,8 @@
       "title": "✨스트레이 키즈(Stray Kids) 필릭스, 한복의 아름다움을 영상에 담다!｜2026 Hanbok Wave 🌊",
       "publishedAt": "2026-11-27T00:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/Rk3YCZdeHNk/mqdefault.jpg",
-      "viewCount": 19132,
-      "likeCount": 3391,
+      "viewCount": 19145,
+      "likeCount": 3392,
       "commentCount": 173
     },
     {
@@ -10164,8 +10206,8 @@
       "title": "대통령의 Y 1회 비하인드",
       "publishedAt": "2026-11-26T10:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/u-aed8txk6s/mqdefault.jpg",
-      "viewCount": 30599,
-      "likeCount": 1911,
+      "viewCount": 30605,
+      "likeCount": 1913,
       "commentCount": 118
     },
     {
@@ -10178,7 +10220,7 @@
       "title": "#대통령의Y 1회 비하인드",
       "publishedAt": "2026-11-26T09:59:11Z",
       "thumbnail": "https://i.ytimg.com/vi/uUZ8oxN1HD8/mqdefault.jpg",
-      "viewCount": 113405,
+      "viewCount": 113406,
       "likeCount": 9452,
       "commentCount": 1458
     },
@@ -10626,7 +10668,7 @@
       "title": "[🐯HO랑이 ] EP. 26 호랑이랑 지독하게 엮이고 싶다 💋 무궁과 나 무궁과 나 | 무궁, 미령",
       "publishedAt": "2026-11-26T09:01:50Z",
       "thumbnail": "https://i.ytimg.com/vi/ovgFCAvERCo/mqdefault.jpg",
-      "viewCount": 9575,
+      "viewCount": 9574,
       "likeCount": 368,
       "commentCount": 69
     },
@@ -10668,8 +10710,8 @@
       "title": "안녕하세요이번엔해경입니다잘부탁드립니다",
       "publishedAt": "2026-11-26T09:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/iElilM5yGqE/mqdefault.jpg",
-      "viewCount": 444184,
-      "likeCount": 1612,
+      "viewCount": 444193,
+      "likeCount": 1613,
       "commentCount": 2516
     },
     {
@@ -10752,7 +10794,7 @@
       "title": "재혼황후 패러디는 하고 싶은데 크레딧을 다 썼을 때",
       "publishedAt": "2026-11-26T08:10:24Z",
       "thumbnail": "https://i.ytimg.com/vi/swVK57fBex4/mqdefault.jpg",
-      "viewCount": 10784,
+      "viewCount": 10783,
       "likeCount": 193,
       "commentCount": 21
     },
@@ -10878,7 +10920,7 @@
       "title": "청년의 오늘이 더 빛날 수 있도록 [교육분야 청년정책]",
       "publishedAt": "2026-11-26T07:47:25Z",
       "thumbnail": "https://i.ytimg.com/vi/0sTKLxpxnFE/mqdefault.jpg",
-      "viewCount": 1377,
+      "viewCount": 1380,
       "likeCount": 5,
       "commentCount": 2
     },
@@ -11116,7 +11158,7 @@
       "title": "[#이재명 LIVE] 전략적 지혜가 필요한 때입니다 | 제54차 대수보",
       "publishedAt": "2026-11-26T05:11:23Z",
       "thumbnail": "https://i.ytimg.com/vi/U_xB4RG7mm8/mqdefault.jpg",
-      "viewCount": 43489,
+      "viewCount": 43493,
       "likeCount": 3529,
       "commentCount": 507
     },
@@ -11200,9 +11242,9 @@
       "title": "무○사 긴장시킨 할매들 출근룩",
       "publishedAt": "2026-11-26T03:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/ArAZrzm08sY/mqdefault.jpg",
-      "viewCount": 819880,
+      "viewCount": 819885,
       "likeCount": 1409,
-      "commentCount": 354
+      "commentCount": 355
     },
     {
       "group": "장관급",
@@ -11312,7 +11354,7 @@
       "title": "난 이 색깔이 좋아🤔",
       "publishedAt": "2026-11-26T01:33:24Z",
       "thumbnail": "https://i.ytimg.com/vi/fLIfpK0gCZg/mqdefault.jpg",
-      "viewCount": 97347,
+      "viewCount": 97349,
       "likeCount": 281,
       "commentCount": 0
     },
@@ -11340,7 +11382,7 @@
       "title": "2026 군인요리대회 「군급식을 부탁해」 우승 메뉴🍽️ 잠발라야와 돼지갈비스튜 만들어보기!👨‍🍳",
       "publishedAt": "2026-11-26T01:05:21Z",
       "thumbnail": "https://i.ytimg.com/vi/-WoJgSj-aus/mqdefault.jpg",
-      "viewCount": 70480,
+      "viewCount": 70481,
       "likeCount": 131,
       "commentCount": 1
     },
@@ -11578,7 +11620,7 @@
       "title": "국민들의 실질적인 주거 선택지🏠",
       "publishedAt": "2026-11-25T10:48:15Z",
       "thumbnail": "https://i.ytimg.com/vi/rd45v6KRqUg/mqdefault.jpg",
-      "viewCount": 34543,
+      "viewCount": 34544,
       "likeCount": 9065,
       "commentCount": 411
     },
@@ -12012,7 +12054,7 @@
       "title": "우승 메뉴 먹고 신난 일병들 텐션 폭발🔥",
       "publishedAt": "2026-11-25T10:03:43Z",
       "thumbnail": "https://i.ytimg.com/vi/-9CzSHk4RGQ/mqdefault.jpg",
-      "viewCount": 66763,
+      "viewCount": 66764,
       "likeCount": 183,
       "commentCount": 1
     },
@@ -12236,7 +12278,7 @@
       "title": "주방 비상 사태 발생🚨?!! 조리병들이 당황한 이유는?",
       "publishedAt": "2026-11-25T09:57:19Z",
       "thumbnail": "https://i.ytimg.com/vi/5jl6IqDvZV8/mqdefault.jpg",
-      "viewCount": 94448,
+      "viewCount": 94560,
       "likeCount": 111,
       "commentCount": 14
     },
@@ -12474,9 +12516,9 @@
       "title": "🍔햄버거,PC방은 없어도 #연평도 엔 OOO이 있다?!🔥#이벤트",
       "publishedAt": "2026-11-25T09:48:52Z",
       "thumbnail": "https://i.ytimg.com/vi/dVQiwgCiXxs/mqdefault.jpg",
-      "viewCount": 2865652,
-      "likeCount": 18415,
-      "commentCount": 719
+      "viewCount": 2868127,
+      "likeCount": 18427,
+      "commentCount": 722
     },
     {
       "group": "차관급",
@@ -12740,7 +12782,7 @@
       "title": "[국방로그2] EP.4 재료 손질만 1시간째..💦 군인요리대회 우승 메뉴를 200인분으로 만들면 벌어지는 일 | 대한민국 국방부",
       "publishedAt": "2026-11-25T09:23:34Z",
       "thumbnail": "https://i.ytimg.com/vi/oxPpRZtg4G0/mqdefault.jpg",
-      "viewCount": 85237,
+      "viewCount": 85236,
       "likeCount": 17,
       "commentCount": 19
     },
@@ -12768,7 +12810,7 @@
       "title": "수출 1조 달러? 묻고 따블로 가! ㅣ 재경이네 경제극장 EP.2",
       "publishedAt": "2026-11-25T09:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/Yye_gpSrXEQ/mqdefault.jpg",
-      "viewCount": 77993,
+      "viewCount": 77995,
       "likeCount": 235,
       "commentCount": 15
     },
@@ -12838,7 +12880,7 @@
       "title": "난 왜 이 순간이 영원할 것 같지…?",
       "publishedAt": "2026-11-25T08:30:37Z",
       "thumbnail": "https://i.ytimg.com/vi/KsZIduMpJis/mqdefault.jpg",
-      "viewCount": 15557,
+      "viewCount": 15558,
       "likeCount": 64,
       "commentCount": 5
     },
@@ -12908,8 +12950,8 @@
       "title": "글로벌 기준을 향한 발걸음, 국제 연대로 성평등의 내일을 넓힙니다 🌍✨",
       "publishedAt": "2026-11-25T07:33:17Z",
       "thumbnail": "https://i.ytimg.com/vi/coQhUBJYxpc/mqdefault.jpg",
-      "viewCount": 33022,
-      "likeCount": 113,
+      "viewCount": 33049,
+      "likeCount": 112,
       "commentCount": 0
     },
     {
@@ -12922,7 +12964,7 @@
       "title": "연 이자 3만 6천 퍼센트, 불법대부업 조직 검거 #shorts",
       "publishedAt": "2026-11-25T07:30:07Z",
       "thumbnail": "https://i.ytimg.com/vi/ak_hPksukPE/mqdefault.jpg",
-      "viewCount": 6438,
+      "viewCount": 6430,
       "likeCount": 163,
       "commentCount": 21
     },
@@ -12950,7 +12992,7 @@
       "title": "[콕!클립] 16편 복지급여 | 신청서 찾고 있었는데, 복지급여가 먼저 찾아왔다",
       "publishedAt": "2026-11-25T07:22:00Z",
       "thumbnail": "https://i.ytimg.com/vi/MA0ZWyjxI4I/mqdefault.jpg",
-      "viewCount": 36328,
+      "viewCount": 36326,
       "likeCount": 12,
       "commentCount": 4
     },
@@ -13062,7 +13104,7 @@
       "title": "[과학 속 데이터 이야기] 세균이 사라진 세상, 정말 더 살기 좋아질까?",
       "publishedAt": "2026-11-25T06:40:30Z",
       "thumbnail": "https://i.ytimg.com/vi/WSW2ZlHNHO8/mqdefault.jpg",
-      "viewCount": 75272,
+      "viewCount": 75275,
       "likeCount": 72,
       "commentCount": 10
     },
@@ -13146,7 +13188,7 @@
       "title": "대학에서 시작하는 청렴교육, 국민권익위원회가 함께합니다🤗",
       "publishedAt": "2026-11-25T05:15:33Z",
       "thumbnail": "https://i.ytimg.com/vi/1edPliO1Sic/mqdefault.jpg",
-      "viewCount": 157,
+      "viewCount": 159,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -13300,7 +13342,7 @@
       "title": "정신건강은 마주하면서 시작합니다",
       "publishedAt": "2026-11-25T01:49:48Z",
       "thumbnail": "https://i.ytimg.com/vi/3yAKvwrpCyk/mqdefault.jpg",
-      "viewCount": 599,
+      "viewCount": 600,
       "likeCount": 9,
       "commentCount": 0
     },
@@ -13356,7 +13398,7 @@
       "title": "\"최소 2대는 예우를 받고 보상을 받는다\" 독립유공자 후손까지 예우하겠습니다",
       "publishedAt": "2026-11-25T01:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/u8Ni9ggO6QU/mqdefault.jpg",
-      "viewCount": 10528,
+      "viewCount": 10529,
       "likeCount": 179,
       "commentCount": 26
     },
@@ -13440,7 +13482,7 @@
       "title": "청와대 X 국민권익위, 구미새마을중앙시장에 떴다! #Shorts",
       "publishedAt": "2026-11-25T00:07:08Z",
       "thumbnail": "https://i.ytimg.com/vi/DDzkkpJPuKs/mqdefault.jpg",
-      "viewCount": 301,
+      "viewCount": 302,
       "likeCount": 8,
       "commentCount": 0
     },
@@ -13510,7 +13552,7 @@
       "title": "부정행위 근절을 향한 청와대의 의지. 매일매일 마치 시험을 치르듯 국민 의견을 듣고 답한다.📃✏️ #이재명#대통령#이재명대통령#국무회의#ktv#이매진",
       "publishedAt": "2026-11-24T12:15:24Z",
       "thumbnail": "https://i.ytimg.com/vi/Kl2j5oy1qnA/mqdefault.jpg",
-      "viewCount": 23304,
+      "viewCount": 23314,
       "likeCount": 846,
       "commentCount": 51
     },
@@ -13524,7 +13566,7 @@
       "title": "마음의 온도는 100℃",
       "publishedAt": "2026-11-24T12:13:00Z",
       "thumbnail": "https://i.ytimg.com/vi/bY-xpS56Npw/mqdefault.jpg",
-      "viewCount": 26109,
+      "viewCount": 26110,
       "likeCount": 4703,
       "commentCount": 292
     },
@@ -13622,7 +13664,7 @@
       "title": "신입들 사이 숨은 10년 차 베테랑 찾기",
       "publishedAt": "2026-11-24T09:10:57Z",
       "thumbnail": "https://i.ytimg.com/vi/C82-NesS4g8/mqdefault.jpg",
-      "viewCount": 147736,
+      "viewCount": 147737,
       "likeCount": 64,
       "commentCount": 14
     },
@@ -13650,8 +13692,8 @@
       "title": "할매 3명 중 1명은 모르는 사실",
       "publishedAt": "2026-11-24T09:01:55Z",
       "thumbnail": "https://i.ytimg.com/vi/0gppVsA2EYI/mqdefault.jpg",
-      "viewCount": 853287,
-      "likeCount": 907,
+      "viewCount": 853288,
+      "likeCount": 908,
       "commentCount": 410
     },
     {
@@ -13664,7 +13706,7 @@
       "title": "탐지견 X 핸들러, 첫 만남부터 삐걱?💦 [킁킁로그2 EP.5]",
       "publishedAt": "2026-11-24T09:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/mJSWpSjI2l0/mqdefault.jpg",
-      "viewCount": 9164,
+      "viewCount": 9166,
       "likeCount": 58,
       "commentCount": 12
     },
@@ -13720,8 +13762,8 @@
       "title": "“이렇게 좋아할 줄 몰랐죠” 연평도 군인들 함박웃음 짓게 한 이것🚂",
       "publishedAt": "2026-11-24T08:55:59Z",
       "thumbnail": "https://i.ytimg.com/vi/vxd3MZa7TcA/mqdefault.jpg",
-      "viewCount": 1312710,
-      "likeCount": 9895,
+      "viewCount": 1314019,
+      "likeCount": 9920,
       "commentCount": 31
     },
     {
@@ -13748,8 +13790,8 @@
       "title": "위기청소년을 지키는 든든한 현장회의, ✨청소년복지실무위원회",
       "publishedAt": "2026-11-24T08:41:01Z",
       "thumbnail": "https://i.ytimg.com/vi/BRq3fTAkRcU/mqdefault.jpg",
-      "viewCount": 29022,
-      "likeCount": 219,
+      "viewCount": 29101,
+      "likeCount": 220,
       "commentCount": 0
     },
     {
@@ -13776,7 +13818,7 @@
       "title": "제주에서도 필요한 의료를 제때 받을 수 있도록! 🏥",
       "publishedAt": "2026-11-24T08:32:00Z",
       "thumbnail": "https://i.ytimg.com/vi/aqnsiBBgwjM/mqdefault.jpg",
-      "viewCount": 94545,
+      "viewCount": 94536,
       "likeCount": 377,
       "commentCount": 0
     },
@@ -14028,7 +14070,7 @@
       "title": "어떤 부정행위도 용납하지 않겠습니다",
       "publishedAt": "2026-11-24T07:27:03Z",
       "thumbnail": "https://i.ytimg.com/vi/d8IoRyKcHyQ/mqdefault.jpg",
-      "viewCount": 20742,
+      "viewCount": 20744,
       "likeCount": 6172,
       "commentCount": 260
     },
@@ -14056,7 +14098,7 @@
       "title": "100% 실제상황 l 편의점으로 직행한 이유",
       "publishedAt": "2026-11-24T07:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/HDKl9eFyQ8g/mqdefault.jpg",
-      "viewCount": 226950,
+      "viewCount": 227010,
       "likeCount": 782,
       "commentCount": 181
     },
@@ -14070,7 +14112,7 @@
       "title": "[식품의약품안전처 X 미니포레스트] HACCP과 미니포레스트의 특별한 만남 ✨",
       "publishedAt": "2026-11-24T07:00:35Z",
       "thumbnail": "https://i.ytimg.com/vi/ZwV55rJzlOw/mqdefault.jpg",
-      "viewCount": 166507,
+      "viewCount": 166918,
       "likeCount": 356,
       "commentCount": 25
     },
@@ -14112,9 +14154,9 @@
       "title": "여러분의 사기가 곧 국방력입니다💪🇰🇷 #연평도에 #위문열차_간_이유 #이벤트",
       "publishedAt": "2026-11-24T06:25:00Z",
       "thumbnail": "https://i.ytimg.com/vi/Yi4g2QFa730/mqdefault.jpg",
-      "viewCount": 849979,
-      "likeCount": 1773,
-      "commentCount": 2015
+      "viewCount": 850926,
+      "likeCount": 1780,
+      "commentCount": 2026
     },
     {
       "group": "차관급",
@@ -14252,8 +14294,8 @@
       "title": "평등을 지키는 사람들을 만나다! 학교 밖 청소년들의 꿈을 응원하는 곳! 🎤천안시학교밖청소년지원센터!",
       "publishedAt": "2026-11-24T04:49:33Z",
       "thumbnail": "https://i.ytimg.com/vi/dcEFmlfpQ7U/mqdefault.jpg",
-      "viewCount": 39807,
-      "likeCount": 184,
+      "viewCount": 39865,
+      "likeCount": 182,
       "commentCount": 1
     },
     {
@@ -14266,7 +14308,7 @@
       "title": "먼저 떠나보낸 가족, 다시 만날 그날까지 | 보통의 하루 | EP.7",
       "publishedAt": "2026-11-24T04:41:08Z",
       "thumbnail": "https://i.ytimg.com/vi/p4ZrEr58-c8/mqdefault.jpg",
-      "viewCount": 24297,
+      "viewCount": 24299,
       "likeCount": 6,
       "commentCount": 4
     },
@@ -14308,7 +14350,7 @@
       "title": "[이벤트] 🏆 12년 만의 세계 1위! 대한민국 디지털정부!",
       "publishedAt": "2026-11-24T02:45:20Z",
       "thumbnail": "https://i.ytimg.com/vi/gLmmIeUXWG0/mqdefault.jpg",
-      "viewCount": 1615418,
+      "viewCount": 1615419,
       "likeCount": 3850,
       "commentCount": 1737
     },
@@ -14322,7 +14364,7 @@
       "title": "(26.11.24.) 이재명 대통령 제50회 국무회의",
       "publishedAt": "2026-11-24T02:26:43Z",
       "thumbnail": "https://i.ytimg.com/vi/HYxUdQh8aEw/mqdefault.jpg",
-      "viewCount": 23353,
+      "viewCount": 23354,
       "likeCount": 1379,
       "commentCount": 42
     },
@@ -14392,7 +14434,7 @@
       "title": "단독경보형감지기 설치 및 관리 방법",
       "publishedAt": "2026-11-24T01:06:56Z",
       "thumbnail": "https://i.ytimg.com/vi/DWP8cm_2Kv0/mqdefault.jpg",
-      "viewCount": 1210,
+      "viewCount": 1209,
       "likeCount": 22,
       "commentCount": 1
     },
@@ -14406,7 +14448,7 @@
       "title": "노로바이러스 전파차단을 위한 소독방법｜아이가 토했다면?",
       "publishedAt": "2026-11-24T01:06:02Z",
       "thumbnail": "https://i.ytimg.com/vi/qS1_TzIrJ-I/mqdefault.jpg",
-      "viewCount": 1267,
+      "viewCount": 1270,
       "likeCount": 12,
       "commentCount": 0
     },
@@ -14434,7 +14476,7 @@
       "title": "노로바이러스 감염증 전파차단방법｜노로바이러스, 이렇게 옮고 이렇게 막아요",
       "publishedAt": "2026-11-24T01:05:41Z",
       "thumbnail": "https://i.ytimg.com/vi/BxA37_t_wtM/mqdefault.jpg",
-      "viewCount": 3593,
+      "viewCount": 3609,
       "likeCount": 35,
       "commentCount": 6
     },
@@ -14518,7 +14560,7 @@
       "title": "기부금 세액공제, 다 똑같은 줄 알았다면? 5가지 유형과 이월공제의 비밀! [국세매거진] #국세청 #세금 #절세",
       "publishedAt": "2026-11-24T01:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/zowXyUe887k/mqdefault.jpg",
-      "viewCount": 1884,
+      "viewCount": 1892,
       "likeCount": 14,
       "commentCount": 1
     },
@@ -14546,7 +14588,7 @@
       "title": "[119영상콘텐츠 공모전 우수상] 현장을 이기는 4글자, 지상전투",
       "publishedAt": "2026-11-24T00:39:41Z",
       "thumbnail": "https://i.ytimg.com/vi/nmX-VWtaefU/mqdefault.jpg",
-      "viewCount": 1968,
+      "viewCount": 1967,
       "likeCount": 51,
       "commentCount": 2
     },
@@ -14630,9 +14672,9 @@
       "title": "야르 아는 할매?!",
       "publishedAt": "2026-11-23T12:20:47Z",
       "thumbnail": "https://i.ytimg.com/vi/FVPr68VCzOA/mqdefault.jpg",
-      "viewCount": 759256,
-      "likeCount": 1496,
-      "commentCount": 500
+      "viewCount": 759259,
+      "likeCount": 1497,
+      "commentCount": 501
     },
     {
       "group": "장관급",
@@ -14644,8 +14686,8 @@
       "title": "제4차 기초생활보장 종합계획｜더 든든해지는 국민의 기본 생활",
       "publishedAt": "2026-11-23T11:19:07Z",
       "thumbnail": "https://i.ytimg.com/vi/IStd72ZA50s/mqdefault.jpg",
-      "viewCount": 497059,
-      "likeCount": 1625,
+      "viewCount": 497820,
+      "likeCount": 1628,
       "commentCount": 227
     },
     {
@@ -14658,7 +14700,7 @@
       "title": "연평도 포격전 영웅들 | 2010년 11월 23일",
       "publishedAt": "2026-11-23T11:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/ZG9RpyucpiM/mqdefault.jpg",
-      "viewCount": 15614,
+      "viewCount": 15623,
       "likeCount": 520,
       "commentCount": 17
     },
@@ -14910,8 +14952,8 @@
       "title": "111.  나를 지키는 작은 선택",
       "publishedAt": "2026-11-23T09:35:37Z",
       "thumbnail": "https://i.ytimg.com/vi/yugP3-bDVT0/mqdefault.jpg",
-      "viewCount": 76,
-      "likeCount": 30,
+      "viewCount": 83,
+      "likeCount": 27,
       "commentCount": 0
     },
     {
@@ -15414,7 +15456,7 @@
       "title": "동탄에서 대구까지! 쌍둥이 산모 긴급 이송 #shorts",
       "publishedAt": "2026-11-23T07:30:17Z",
       "thumbnail": "https://i.ytimg.com/vi/SB9d_5mk_xc/mqdefault.jpg",
-      "viewCount": 34731,
+      "viewCount": 34758,
       "likeCount": 558,
       "commentCount": 37
     },
@@ -15470,7 +15512,7 @@
       "title": "마음이 힘들 땐 마주해요",
       "publishedAt": "2026-11-23T06:21:11Z",
       "thumbnail": "https://i.ytimg.com/vi/B92xnv12Tfs/mqdefault.jpg",
-      "viewCount": 707,
+      "viewCount": 708,
       "likeCount": 9,
       "commentCount": 0
     },
@@ -15582,7 +15624,7 @@
       "title": "[소나무에 대한 오해와 진실] 소나무는 도대체 왜...?",
       "publishedAt": "2026-11-23T04:06:17Z",
       "thumbnail": "https://i.ytimg.com/vi/eT4zwBNhS_s/mqdefault.jpg",
-      "viewCount": 52144,
+      "viewCount": 52147,
       "likeCount": 506,
       "commentCount": 872
     },
@@ -15750,7 +15792,7 @@
       "title": "성평등가족부 산하기관에 무슨일이? SNS 담당자 픽 콘텐츠! 수능 특별 편 픽셋 (PICK 3)",
       "publishedAt": "2026-11-23T02:30:29Z",
       "thumbnail": "https://i.ytimg.com/vi/7NVeePOI_v4/mqdefault.jpg",
-      "viewCount": 10703,
+      "viewCount": 10739,
       "likeCount": 29,
       "commentCount": 1
     },
@@ -15820,7 +15862,7 @@
       "title": "76.  흑역사지워드림",
       "publishedAt": "2026-11-23T02:24:40Z",
       "thumbnail": "https://i.ytimg.com/vi/nhXl6x9_iBw/mqdefault.jpg",
-      "viewCount": 1049,
+      "viewCount": 1050,
       "likeCount": 7,
       "commentCount": 0
     },
@@ -15862,7 +15904,7 @@
       "title": "73.  창문",
       "publishedAt": "2026-11-23T02:23:07Z",
       "thumbnail": "https://i.ytimg.com/vi/ZSJUfqHKIeE/mqdefault.jpg",
-      "viewCount": 1046,
+      "viewCount": 1044,
       "likeCount": 4,
       "commentCount": 0
     },
@@ -15960,9 +16002,9 @@
       "title": "🎁#이벤트 공연에, 전시, 영화, 책까지! #청년문화예술패스 꼭 사용하세요 #12월31일까지",
       "publishedAt": "2026-11-23T01:21:37Z",
       "thumbnail": "https://i.ytimg.com/vi/cg68DIB-Rzw/mqdefault.jpg",
-      "viewCount": 601986,
+      "viewCount": 602734,
       "likeCount": 791,
-      "commentCount": 1065
+      "commentCount": 1066
     },
     {
       "group": "기타",
@@ -16030,7 +16072,7 @@
       "title": "해외 전문가가 바라 본 K-방산과 핵추진잠수함!",
       "publishedAt": "2026-11-23T01:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/kFcIMS3EcTU/mqdefault.jpg",
-      "viewCount": 4138,
+      "viewCount": 4140,
       "likeCount": 39,
       "commentCount": 1
     },
@@ -16044,7 +16086,7 @@
       "title": "기부했더니 혜택이 돌아온다?! 세액공제·답례품·전자기부금영수증 총정리 [국세매거진] #국세청 #세금 #절세",
       "publishedAt": "2026-11-23T01:00:03Z",
       "thumbnail": "https://i.ytimg.com/vi/uov81dpVt7A/mqdefault.jpg",
-      "viewCount": 1494,
+      "viewCount": 1509,
       "likeCount": 19,
       "commentCount": 1
     },
@@ -16058,8 +16100,8 @@
       "title": "독립유공자 바로 봄 캠페인 [우리 동네 영웅에게 연결 중]",
       "publishedAt": "2026-11-23T00:41:00Z",
       "thumbnail": "https://i.ytimg.com/vi/KcbTy-9-YDA/mqdefault.jpg",
-      "viewCount": 140770,
-      "likeCount": 656,
+      "viewCount": 140973,
+      "likeCount": 653,
       "commentCount": 2
     },
     {
@@ -16114,7 +16156,7 @@
       "title": "생방송 중 돌발행동한 남성의 정체 #shorts",
       "publishedAt": "2026-11-22T10:00:18Z",
       "thumbnail": "https://i.ytimg.com/vi/1IF0THRF2vI/mqdefault.jpg",
-      "viewCount": 4572,
+      "viewCount": 4569,
       "likeCount": 56,
       "commentCount": 4
     },
@@ -16283,7 +16325,7 @@
       "publishedAt": "2026-11-21T08:44:42Z",
       "thumbnail": "https://i.ytimg.com/vi/3EMlKg-czqw/mqdefault.jpg",
       "viewCount": 78570,
-      "likeCount": 10045,
+      "likeCount": 10046,
       "commentCount": 357
     },
     {
@@ -16366,7 +16408,7 @@
       "title": "점심 먹긴 틀렸네",
       "publishedAt": "2026-11-21T08:37:41Z",
       "thumbnail": "https://i.ytimg.com/vi/RdFGPPncmj4/mqdefault.jpg",
-      "viewCount": 161006,
+      "viewCount": 161007,
       "likeCount": 12792,
       "commentCount": 523
     },
@@ -16436,7 +16478,7 @@
       "title": "울산의 놀라운 속도👏",
       "publishedAt": "2026-11-21T07:45:40Z",
       "thumbnail": "https://i.ytimg.com/vi/9mcFpSaSzqI/mqdefault.jpg",
-      "viewCount": 35316,
+      "viewCount": 35317,
       "likeCount": 7760,
       "commentCount": 329
     },
@@ -16464,7 +16506,7 @@
       "title": "올해는 김장 몇 포기?",
       "publishedAt": "2026-11-21T05:20:40Z",
       "thumbnail": "https://i.ytimg.com/vi/5JDsT4ulRXE/mqdefault.jpg",
-      "viewCount": 40339,
+      "viewCount": 40341,
       "likeCount": 7765,
       "commentCount": 311
     },
@@ -16577,7 +16619,7 @@
       "publishedAt": "2026-11-20T11:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/yGI0hyMi0No/mqdefault.jpg",
       "viewCount": 124985,
-      "likeCount": 522,
+      "likeCount": 523,
       "commentCount": 14
     },
     {
@@ -16604,7 +16646,7 @@
       "title": "대한민국 청년정책 릴레이 토크쇼〈공무집행중입니다만〉 l  Ep.1 성평등가족부 편",
       "publishedAt": "2026-11-20T10:02:07Z",
       "thumbnail": "https://i.ytimg.com/vi/DGCxiIfWjgA/mqdefault.jpg",
-      "viewCount": 116154,
+      "viewCount": 116156,
       "likeCount": 86,
       "commentCount": 27
     },
@@ -16646,7 +16688,7 @@
       "title": "셀 수 없다! 폭풍 추가되는 ㅇㅇ? 추추추가요~#이재명#대통령#이재명대통령#ktv#이매진",
       "publishedAt": "2026-11-20T08:57:22Z",
       "thumbnail": "https://i.ytimg.com/vi/E9pqdHJRzxM/mqdefault.jpg",
-      "viewCount": 25598,
+      "viewCount": 25601,
       "likeCount": 5079,
       "commentCount": 131
     },
@@ -16702,7 +16744,7 @@
       "title": "전쟁 속 1만 4천 명을 살린 선장의 선택 #언성히어로즈 #흥남철수작전 #레너드라루",
       "publishedAt": "2026-11-20T08:39:33Z",
       "thumbnail": "https://i.ytimg.com/vi/bHSeUZGB-4w/mqdefault.jpg",
-      "viewCount": 3436,
+      "viewCount": 3439,
       "likeCount": 103,
       "commentCount": 6
     },
@@ -16926,7 +16968,7 @@
       "title": "몬스터볼에서 O가 나왔다?!",
       "publishedAt": "2026-11-20T07:58:55Z",
       "thumbnail": "https://i.ytimg.com/vi/iOtlgJTdzfY/mqdefault.jpg",
-      "viewCount": 1917,
+      "viewCount": 1916,
       "likeCount": 33,
       "commentCount": 0
     },
@@ -16940,7 +16982,7 @@
       "title": "시험 부정행위, 일벌백계하겠습니다",
       "publishedAt": "2026-11-20T07:37:14Z",
       "thumbnail": "https://i.ytimg.com/vi/A56aT22HQ7E/mqdefault.jpg",
-      "viewCount": 40701,
+      "viewCount": 40702,
       "likeCount": 8513,
       "commentCount": 380
     },
@@ -17388,8 +17430,8 @@
       "title": "양육비선지급제 소득기준 전면 폐지!",
       "publishedAt": "2026-11-20T03:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/Pr2rwIa84xI/mqdefault.jpg",
-      "viewCount": 45691,
-      "likeCount": 105,
+      "viewCount": 45759,
+      "likeCount": 106,
       "commentCount": 0
     },
     {
@@ -17542,7 +17584,7 @@
       "title": "🍱 먹GO보GO 6화 | 아내 음식 사랑으로 먹는다는 윤형빈",
       "publishedAt": "2026-11-20T01:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/4A7hvTyoap4/mqdefault.jpg",
-      "viewCount": 182211,
+      "viewCount": 182210,
       "likeCount": 2062,
       "commentCount": 4
     },
@@ -17598,8 +17640,8 @@
       "title": "(🎁 이벤트🎁 )🍱 먹GO보GO 6화 | ‘국민의 한마디, 맛있게 먹GO 깊이 새기GO’ feat.댓글읽기 편",
       "publishedAt": "2026-11-20T01:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/p9kSzj813xM/mqdefault.jpg",
-      "viewCount": 416882,
-      "likeCount": 30650,
+      "viewCount": 416883,
+      "likeCount": 30648,
       "commentCount": 1579
     },
     {
@@ -17780,7 +17822,7 @@
       "title": "[대통령 풀영상] 이재명 대통령 서울 공항 도착 행사 풀영상#이재명#대통령#공항#도착#풀영상",
       "publishedAt": "2026-11-19T11:42:50Z",
       "thumbnail": "https://i.ytimg.com/vi/ctfbDeKBcSw/mqdefault.jpg",
-      "viewCount": 98783,
+      "viewCount": 98784,
       "likeCount": 4762,
       "commentCount": 562
     },
@@ -18018,7 +18060,7 @@
       "title": "[대통령 풀영상] 이 대통령 APEC 정상회의 일정 끝. 중국 선전 공항 출발 행사 풀영상#이재명#대통령#선전#공항#출발행사#풀영상#이매진",
       "publishedAt": "2026-11-19T08:25:50Z",
       "thumbnail": "https://i.ytimg.com/vi/MIMBzRlQ3hg/mqdefault.jpg",
-      "viewCount": 138390,
+      "viewCount": 138397,
       "likeCount": 2387,
       "commentCount": 207
     },
@@ -18032,7 +18074,7 @@
       "title": "APEC의 여정은 계속됩니다 | APEC 정상회의",
       "publishedAt": "2026-11-19T08:09:05Z",
       "thumbnail": "https://i.ytimg.com/vi/SdwQjeZUdZs/mqdefault.jpg",
-      "viewCount": 49842,
+      "viewCount": 49843,
       "likeCount": 3321,
       "commentCount": 766
     },
@@ -18144,7 +18186,7 @@
       "title": "농업인을 키웁니다! l 차대표의 농촌극장 EP.3 한국농수산대학교 편",
       "publishedAt": "2026-11-19T07:50:51Z",
       "thumbnail": "https://i.ytimg.com/vi/J4Pe_7-h15c/mqdefault.jpg",
-      "viewCount": 17547,
+      "viewCount": 17549,
       "likeCount": 18,
       "commentCount": 5
     },
@@ -18215,7 +18257,7 @@
       "publishedAt": "2026-11-19T07:13:45Z",
       "thumbnail": "https://i.ytimg.com/vi/PTyMBeFLZ1c/mqdefault.jpg",
       "viewCount": 37066,
-      "likeCount": 8110,
+      "likeCount": 8109,
       "commentCount": 362
     },
     {
@@ -18228,7 +18270,7 @@
       "title": "🚦 어린이 교통안전 수칙을 지켜라 | 어린이 교통안전 수칙 (Full ver.)",
       "publishedAt": "2026-11-19T06:53:31Z",
       "thumbnail": "https://i.ytimg.com/vi/n1UMdKLloI0/mqdefault.jpg",
-      "viewCount": 859508,
+      "viewCount": 860807,
       "likeCount": 49,
       "commentCount": 4
     },
@@ -18242,7 +18284,7 @@
       "title": "🚦 어린이 교통안전 수칙을 지켜라 | 어린이 교통안전 수칙 (Short ver.)",
       "publishedAt": "2026-11-19T06:53:24Z",
       "thumbnail": "https://i.ytimg.com/vi/bkUQW1NrLic/mqdefault.jpg",
-      "viewCount": 1625097,
+      "viewCount": 1626501,
       "likeCount": 8,
       "commentCount": 0
     },
@@ -18368,7 +18410,7 @@
       "title": "등록하면 끝? 연차등록료 납부 꿀팁 대방출!",
       "publishedAt": "2026-11-19T05:08:53Z",
       "thumbnail": "https://i.ytimg.com/vi/snzyxh7eIWA/mqdefault.jpg",
-      "viewCount": 1269,
+      "viewCount": 1268,
       "likeCount": 27,
       "commentCount": 3
     },
@@ -18382,7 +18424,7 @@
       "title": "10년마다 돌아오는 상표권 갱신, 타이밍 놓치지 마세요!",
       "publishedAt": "2026-11-19T05:07:59Z",
       "thumbnail": "https://i.ytimg.com/vi/Q7g9fByxKaw/mqdefault.jpg",
-      "viewCount": 522,
+      "viewCount": 521,
       "likeCount": 30,
       "commentCount": 2
     },
@@ -18522,7 +18564,7 @@
       "title": "섬마을에 복지가 도착했습니다",
       "publishedAt": "2026-11-19T03:00:30Z",
       "thumbnail": "https://i.ytimg.com/vi/KjtPnnNaCn0/mqdefault.jpg",
-      "viewCount": 762,
+      "viewCount": 763,
       "likeCount": 20,
       "commentCount": 6
     },
@@ -19125,7 +19167,7 @@
       "publishedAt": "2026-11-18T08:31:20Z",
       "thumbnail": "https://i.ytimg.com/vi/7aagSHPAYVw/mqdefault.jpg",
       "viewCount": 37229,
-      "likeCount": 6300,
+      "likeCount": 6299,
       "commentCount": 277
     },
     {
@@ -19180,7 +19222,7 @@
       "title": "저 정말 바라는 거 없어요",
       "publishedAt": "2026-11-18T08:15:04Z",
       "thumbnail": "https://i.ytimg.com/vi/f9uOpkVgeGY/mqdefault.jpg",
-      "viewCount": 1710,
+      "viewCount": 1708,
       "likeCount": 40,
       "commentCount": 7
     },
@@ -19334,7 +19376,7 @@
       "title": "금은방 안 수상한 움직임?! #shorts",
       "publishedAt": "2026-11-18T07:30:32Z",
       "thumbnail": "https://i.ytimg.com/vi/7aef4EBqzcI/mqdefault.jpg",
-      "viewCount": 6089,
+      "viewCount": 6084,
       "likeCount": 119,
       "commentCount": 5
     },
@@ -19348,7 +19390,7 @@
       "title": "경주에서 선전으로 🦋 ㅣ 한-중 정상회담",
       "publishedAt": "2026-11-18T07:18:54Z",
       "thumbnail": "https://i.ytimg.com/vi/xCiVqc8J6QQ/mqdefault.jpg",
-      "viewCount": 55913,
+      "viewCount": 55923,
       "likeCount": 3009,
       "commentCount": 456
     },
@@ -19600,7 +19642,7 @@
       "title": "🎤 청년의 목소리가 정책이 되는 순간! 🎶 권익보이즈 2집 '청년정책패널모집(Tap-tap)' 무대✨",
       "publishedAt": "2026-11-18T05:36:30Z",
       "thumbnail": "https://i.ytimg.com/vi/OKhbtu0seec/mqdefault.jpg",
-      "viewCount": 871,
+      "viewCount": 867,
       "likeCount": 166,
       "commentCount": 502
     },
@@ -19684,7 +19726,7 @@
       "title": "[현장영상]K-브랜드 정부인증제도 1기 참여기업 간담회",
       "publishedAt": "2026-11-18T04:35:26Z",
       "thumbnail": "https://i.ytimg.com/vi/8-qo4yUzl9M/mqdefault.jpg",
-      "viewCount": 656,
+      "viewCount": 654,
       "likeCount": 17,
       "commentCount": 2
     },
@@ -19782,7 +19824,7 @@
       "title": "내 아이가, 혹은 내가 딥페이크 성범죄의 피해자가 됐다면 어떻게 대응하실 건가요? 😨 |「디지털 SOS : 일상을 되찾는 선택」",
       "publishedAt": "2026-11-18T03:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/x6U-Ev_IwsM/mqdefault.jpg",
-      "viewCount": 430303,
+      "viewCount": 430296,
       "likeCount": 1063,
       "commentCount": 6
     },
@@ -19866,7 +19908,7 @@
       "title": "부부 공동명의 종부세, 어떤 방식이 더 유리할까? 국세청 세액계산 서비스로 확인하세요! #국세청 #종합부동산세 #주간핫클릭",
       "publishedAt": "2026-11-18T01:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/-Ee7MRVDdR4/mqdefault.jpg",
-      "viewCount": 2987,
+      "viewCount": 2991,
       "likeCount": 26,
       "commentCount": 1
     },
@@ -20552,7 +20594,7 @@
       "title": "남의 오토바이 훔치려다 주인이 오자 '헉!'",
       "publishedAt": "2026-11-17T08:45:30Z",
       "thumbnail": "https://i.ytimg.com/vi/r8EasqfGb74/mqdefault.jpg",
-      "viewCount": 22591,
+      "viewCount": 22590,
       "likeCount": 286,
       "commentCount": 26
     },
@@ -20566,8 +20608,8 @@
       "title": "내 집 마련 뭐부터 시작하지?",
       "publishedAt": "2026-11-17T08:43:55Z",
       "thumbnail": "https://i.ytimg.com/vi/F4sr4S_kcVw/mqdefault.jpg",
-      "viewCount": 1499502,
-      "likeCount": 4194,
+      "viewCount": 1501825,
+      "likeCount": 4196,
       "commentCount": 2
     },
     {
@@ -20580,8 +20622,8 @@
       "title": "전세보증 보험료 돌려받는 법",
       "publishedAt": "2026-11-17T08:43:49Z",
       "thumbnail": "https://i.ytimg.com/vi/B8mgnET7J3Q/mqdefault.jpg",
-      "viewCount": 1426999,
-      "likeCount": 3441,
+      "viewCount": 1428881,
+      "likeCount": 3442,
       "commentCount": 5
     },
     {
@@ -20594,8 +20636,8 @@
       "title": "매달 나가는 월세 지원받을 수 있을까?",
       "publishedAt": "2026-11-17T08:43:44Z",
       "thumbnail": "https://i.ytimg.com/vi/qZKz59m4g8Y/mqdefault.jpg",
-      "viewCount": 1772733,
-      "likeCount": 7272,
+      "viewCount": 1774226,
+      "likeCount": 7277,
       "commentCount": 8
     },
     {
@@ -20608,7 +20650,7 @@
       "title": "이사 걱정 덜하고 살 집 없을까?",
       "publishedAt": "2026-11-17T08:43:28Z",
       "thumbnail": "https://i.ytimg.com/vi/icitx3hHYHo/mqdefault.jpg",
-      "viewCount": 1453729,
+      "viewCount": 1455841,
       "likeCount": 4103,
       "commentCount": 4
     },
@@ -20622,8 +20664,8 @@
       "title": "대학생인데 저렴한 방 없을까?",
       "publishedAt": "2026-11-17T08:43:23Z",
       "thumbnail": "https://i.ytimg.com/vi/QqgH_uQVaM0/mqdefault.jpg",
-      "viewCount": 1536354,
-      "likeCount": 3674,
+      "viewCount": 1537763,
+      "likeCount": 3676,
       "commentCount": 2
     },
     {
@@ -20804,7 +20846,7 @@
       "title": "숙소가 멋대로 예약 취소하면? 분쟁해결기준 개정안 | 공정애니",
       "publishedAt": "2026-11-17T07:00:20Z",
       "thumbnail": "https://i.ytimg.com/vi/yxUZq3uPxBw/mqdefault.jpg",
-      "viewCount": 165,
+      "viewCount": 166,
       "likeCount": 5,
       "commentCount": 2
     },
@@ -20818,7 +20860,7 @@
       "title": "🇰🇷 대한민국, 국제전기통신연합(ITU) 이사국 10선 연임 성공! 🏆 #대한민국 #ITU #shorts",
       "publishedAt": "2026-11-17T06:43:49Z",
       "thumbnail": "https://i.ytimg.com/vi/1M9yo3kQX_U/mqdefault.jpg",
-      "viewCount": 15581,
+      "viewCount": 15582,
       "likeCount": 39,
       "commentCount": 1
     },
@@ -20888,7 +20930,7 @@
       "title": "독립유공자 바로 봄 캠페인 [우리 동네 영웅에게 연결 중]",
       "publishedAt": "2026-11-17T06:01:56Z",
       "thumbnail": "https://i.ytimg.com/vi/ETLwnsJK0J8/mqdefault.jpg",
-      "viewCount": 55270,
+      "viewCount": 55351,
       "likeCount": 50,
       "commentCount": 2
     },
@@ -20903,7 +20945,7 @@
       "publishedAt": "2026-11-17T05:53:10Z",
       "thumbnail": "https://i.ytimg.com/vi/vyovjLcfWXk/mqdefault.jpg",
       "viewCount": 50018,
-      "likeCount": 8955,
+      "likeCount": 8954,
       "commentCount": 434
     },
     {
@@ -20930,7 +20972,7 @@
       "title": "KOPIA, 아프리카에 녹색 혁명을 심다 #벼 #아프리카벼재배 #해외농업기술",
       "publishedAt": "2026-11-17T05:35:59Z",
       "thumbnail": "https://i.ytimg.com/vi/W564RR3zmM8/mqdefault.jpg",
-      "viewCount": 89545,
+      "viewCount": 89543,
       "likeCount": 17,
       "commentCount": 2
     },
@@ -21168,8 +21210,8 @@
       "title": "베테랑 농부 부부의 선택형 공익직불금 사용법!",
       "publishedAt": "2026-11-17T01:38:10Z",
       "thumbnail": "https://i.ytimg.com/vi/MJ_uhlgkTnM/mqdefault.jpg",
-      "viewCount": 2004509,
-      "likeCount": 4436,
+      "viewCount": 2006099,
+      "likeCount": 4438,
       "commentCount": 0
     },
     {
@@ -21182,7 +21224,7 @@
       "title": "베테랑 농부 부부가 알려주는 공익직불금 사용법! | 농부의 영수증 선택형 공익직불금편",
       "publishedAt": "2026-11-17T01:32:18Z",
       "thumbnail": "https://i.ytimg.com/vi/_HDrl8gupGk/mqdefault.jpg",
-      "viewCount": 51152,
+      "viewCount": 51503,
       "likeCount": 155,
       "commentCount": 122
     },
@@ -21547,7 +21589,7 @@
       "publishedAt": "2026-11-16T14:04:35Z",
       "thumbnail": "https://i.ytimg.com/vi/TWLcnL2Bhw8/mqdefault.jpg",
       "viewCount": 32086,
-      "likeCount": 7562,
+      "likeCount": 7561,
       "commentCount": 345
     },
     {
@@ -21588,7 +21630,7 @@
       "title": "얼굴만 봐도 웃음이 절로😄",
       "publishedAt": "2026-11-16T12:57:34Z",
       "thumbnail": "https://i.ytimg.com/vi/E2w4_exJ6FA/mqdefault.jpg",
-      "viewCount": 41351,
+      "viewCount": 41350,
       "likeCount": 8105,
       "commentCount": 415
     },
@@ -22204,7 +22246,7 @@
       "title": "[2027 수능] 수험생 여러분의 더 빛날 내일을 위해🔥 부산대 응원단 'PINALE'가 응원합니다!",
       "publishedAt": "2026-11-16T07:29:44Z",
       "thumbnail": "https://i.ytimg.com/vi/5VwCshJqJ6E/mqdefault.jpg",
-      "viewCount": 8628,
+      "viewCount": 8629,
       "likeCount": 50,
       "commentCount": 50
     },
@@ -22260,8 +22302,8 @@
       "title": "같이 공부할래요?✏️ | 국토부 사무관과 함께 스터디 윗 미 | 청년을 위한 주거 정책 알아보기",
       "publishedAt": "2026-11-16T07:04:27Z",
       "thumbnail": "https://i.ytimg.com/vi/AJxIbDxVfkw/mqdefault.jpg",
-      "viewCount": 522586,
-      "likeCount": 2911,
+      "viewCount": 522919,
+      "likeCount": 2913,
       "commentCount": 323
     },
     {
@@ -22302,8 +22344,8 @@
       "title": "마닐라 가는 비행기에서",
       "publishedAt": "2026-11-16T06:29:17Z",
       "thumbnail": "https://i.ytimg.com/vi/qHoQq17rJqg/mqdefault.jpg",
-      "viewCount": 211478,
-      "likeCount": 30566,
+      "viewCount": 211500,
+      "likeCount": 30567,
       "commentCount": 4364
     },
     {
@@ -22372,8 +22414,8 @@
       "title": "Kumusta 💐 마닐라에 도착했습니다",
       "publishedAt": "2026-11-16T05:44:03Z",
       "thumbnail": "https://i.ytimg.com/vi/M2J-ZXVUGbM/mqdefault.jpg",
-      "viewCount": 88545,
-      "likeCount": 16055,
+      "viewCount": 88546,
+      "likeCount": 16054,
       "commentCount": 1306
     },
     {
@@ -22428,7 +22470,7 @@
       "title": "[대통령 풀영상] 이재명 대통령, 아세안 정상회의 참석 위해 필리핀 마닐라 도착 풀영상 #이재명#대통령#필리핀#아세안#ktv#이매진",
       "publishedAt": "2026-11-16T04:58:00Z",
       "thumbnail": "https://i.ytimg.com/vi/QJGEe5vHnPw/mqdefault.jpg",
-      "viewCount": 49843,
+      "viewCount": 49844,
       "likeCount": 3075,
       "commentCount": 205
     },
@@ -22470,7 +22512,7 @@
       "title": "✏️ 본동초등학교와 함께 알아보는 지진발생 시 행동요령",
       "publishedAt": "2026-11-16T02:22:00Z",
       "thumbnail": "https://i.ytimg.com/vi/DNMuHMNTmvM/mqdefault.jpg",
-      "viewCount": 6928,
+      "viewCount": 6929,
       "likeCount": 24,
       "commentCount": 2
     },
@@ -22526,7 +22568,7 @@
       "title": "발달장애인 인식개선 캠페인 (40초)",
       "publishedAt": "2026-11-16T01:54:29Z",
       "thumbnail": "https://i.ytimg.com/vi/QHmH-ZesisU/mqdefault.jpg",
-      "viewCount": 869123,
+      "viewCount": 869829,
       "likeCount": 1487,
       "commentCount": 3237
     },
@@ -22568,8 +22610,8 @@
       "title": "ASEAN&APEC, 잘 다녀오겠습니다👋",
       "publishedAt": "2026-11-16T01:19:11Z",
       "thumbnail": "https://i.ytimg.com/vi/0vwLTDtxzdo/mqdefault.jpg",
-      "viewCount": 151280,
-      "likeCount": 24940,
+      "viewCount": 151281,
+      "likeCount": 24941,
       "commentCount": 3667
     },
     {
@@ -22596,7 +22638,7 @@
       "title": "종부세, 무작정 내지 마세요! 납부 전 필수 체크부터 부부 공동명의 절세법까지 [국세매거진] #국세청 #세금 #절세",
       "publishedAt": "2026-11-16T01:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/UHFC2oY9giI/mqdefault.jpg",
-      "viewCount": 3123,
+      "viewCount": 3124,
       "likeCount": 20,
       "commentCount": 1
     },
@@ -22666,8 +22708,8 @@
       "title": "맑음 연구가 김맑자가 알려주는 맑은 겨울 비법! 👵❄️",
       "publishedAt": "2026-11-16T00:11:39Z",
       "thumbnail": "https://i.ytimg.com/vi/YBRbaWmrOjg/mqdefault.jpg",
-      "viewCount": 129322,
-      "likeCount": 1091,
+      "viewCount": 129385,
+      "likeCount": 1093,
       "commentCount": 0
     },
     {
@@ -22680,7 +22722,7 @@
       "title": "올겨울, 맑자할매가 알려주는 맑은 하늘 만드는 법!",
       "publishedAt": "2026-11-16T00:11:30Z",
       "thumbnail": "https://i.ytimg.com/vi/hKG8u8pWqKs/mqdefault.jpg",
-      "viewCount": 356853,
+      "viewCount": 357209,
       "likeCount": 572,
       "commentCount": 1689
     },
@@ -22806,7 +22848,7 @@
       "title": "[명言명心]  '국민 예산'으로 더 강해지는 대한민국. KTV 이매진에서 준비한 '2027 예산안' 설명 마지막 편! 이번 편에서는 전문가의 목소리를 들어봅니다~#이재명#이매진",
       "publishedAt": "2026-11-15T08:19:45Z",
       "thumbnail": "https://i.ytimg.com/vi/opC_Lfm-lNU/mqdefault.jpg",
-      "viewCount": 23091,
+      "viewCount": 23092,
       "likeCount": 737,
       "commentCount": 48
     },
@@ -22890,8 +22932,8 @@
       "title": "신혼부부 임대주택, 혼인신고는 언제?",
       "publishedAt": "2026-11-14T02:30:24Z",
       "thumbnail": "https://i.ytimg.com/vi/cVgOuQQVryM/mqdefault.jpg",
-      "viewCount": 3101450,
-      "likeCount": 5827,
+      "viewCount": 3105511,
+      "likeCount": 5832,
       "commentCount": 1
     },
     {
@@ -23002,7 +23044,7 @@
       "title": "초등학생에게 '허위 광고'를 묻다 | 김현철과 살펴보는 공정거래의 가치, 공정클라스 EP03",
       "publishedAt": "2026-11-13T10:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/d6dNmQRYeyI/mqdefault.jpg",
-      "viewCount": 40699,
+      "viewCount": 40701,
       "likeCount": 417,
       "commentCount": 905
     },
@@ -23016,8 +23058,8 @@
       "title": "\"예배당 문을 다 잠그더니…\" 드라마 '100일의 거짓말' 속 계암리 사건, 실제 생존자의 증언",
       "publishedAt": "2026-11-13T10:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/MfUSenkyGTQ/mqdefault.jpg",
-      "viewCount": 1503244,
-      "likeCount": 46316,
+      "viewCount": 1503985,
+      "likeCount": 46330,
       "commentCount": 880
     },
     {
@@ -23311,7 +23353,7 @@
       "publishedAt": "2026-11-13T09:12:52Z",
       "thumbnail": "https://i.ytimg.com/vi/BKvb32Y3wrQ/mqdefault.jpg",
       "viewCount": 47705,
-      "likeCount": 9259,
+      "likeCount": 9258,
       "commentCount": 589
     },
     {
@@ -23324,7 +23366,7 @@
       "title": "배우고, 익히고, 현장의 기술로 GO! HD현대중공업 필드 테크니션🚢｜KNDA 뉴딜마불",
       "publishedAt": "2026-11-13T09:09:30Z",
       "thumbnail": "https://i.ytimg.com/vi/2i54henOz40/mqdefault.jpg",
-      "viewCount": 131416,
+      "viewCount": 132014,
       "likeCount": 643,
       "commentCount": 1808
     },
@@ -23744,7 +23786,7 @@
       "title": "🇰🇷 대한민국을 지키는 힘, K-DEFENSE POWER! | 대한민국 국방부",
       "publishedAt": "2026-11-13T07:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/BfQSRmLhfC4/mqdefault.jpg",
-      "viewCount": 507854,
+      "viewCount": 507852,
       "likeCount": 108,
       "commentCount": 23
     },
@@ -23758,7 +23800,7 @@
       "title": "\"그건 스피커..\" 모두 경찰의 계획이었다. #shorts",
       "publishedAt": "2026-11-13T07:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/mSP0fdUdhEo/mqdefault.jpg",
-      "viewCount": 32082,
+      "viewCount": 32069,
       "likeCount": 510,
       "commentCount": 30
     },
@@ -23814,7 +23856,7 @@
       "title": "역대급 AI 서비스 등장! 이제 AI로 민생까지 살린다!",
       "publishedAt": "2026-11-13T06:38:32Z",
       "thumbnail": "https://i.ytimg.com/vi/CqGkBoGSQNI/mqdefault.jpg",
-      "viewCount": 48664,
+      "viewCount": 48665,
       "likeCount": 100,
       "commentCount": 186
     },
@@ -23828,8 +23870,8 @@
       "title": "공익직불금, 청년농부는 이렇게 씁니다!",
       "publishedAt": "2026-11-13T06:31:21Z",
       "thumbnail": "https://i.ytimg.com/vi/nFytetGaTEw/mqdefault.jpg",
-      "viewCount": 5889177,
-      "likeCount": 11752,
+      "viewCount": 5893215,
+      "likeCount": 11757,
       "commentCount": 0
     },
     {
@@ -23842,7 +23884,7 @@
       "title": "청년농부가 알려주는 공익직불금 사용법! | 농부의 영수증 기본형 공익직불금편",
       "publishedAt": "2026-11-13T06:28:17Z",
       "thumbnail": "https://i.ytimg.com/vi/4C37AGXc2V4/mqdefault.jpg",
-      "viewCount": 138135,
+      "viewCount": 138192,
       "likeCount": 121,
       "commentCount": 37
     },
@@ -23870,7 +23912,7 @@
       "title": "🌾 #농지조사 가장 궁금했던 '4가지 질문'에 답하다",
       "publishedAt": "2026-11-13T06:25:00Z",
       "thumbnail": "https://i.ytimg.com/vi/g5Svp-naYQ0/mqdefault.jpg",
-      "viewCount": 2249241,
+      "viewCount": 2250254,
       "likeCount": 101,
       "commentCount": 21
     },
@@ -23970,7 +24012,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4e4txEcWdfU/mqdefault.jpg",
       "viewCount": 4306,
       "likeCount": 62,
-      "commentCount": 9
+      "commentCount": 8
     },
     {
       "group": "장관급",
@@ -24081,7 +24123,7 @@
       "publishedAt": "2026-11-13T04:16:34Z",
       "thumbnail": "https://i.ytimg.com/vi/tw57olYCmCA/mqdefault.jpg",
       "viewCount": 166553,
-      "likeCount": 22599,
+      "likeCount": 22598,
       "commentCount": 1166
     },
     {
@@ -24094,7 +24136,7 @@
       "title": "제 5차 철도망 계획 의견수렴",
       "publishedAt": "2026-11-13T03:39:18Z",
       "thumbnail": "https://i.ytimg.com/vi/ym9tphXPdzA/mqdefault.jpg",
-      "viewCount": 69331,
+      "viewCount": 69343,
       "likeCount": 685,
       "commentCount": 986
     },
@@ -24122,9 +24164,9 @@
       "title": "[#이재명 LIVE] 신뢰받는 자본시장, 현장에서 묻고 답을 찾다 | 자본시장 정책 간담회",
       "publishedAt": "2026-11-13T03:05:50Z",
       "thumbnail": "https://i.ytimg.com/vi/Wo-PqQwjEbo/mqdefault.jpg",
-      "viewCount": 196629,
+      "viewCount": 196631,
       "likeCount": 11902,
-      "commentCount": 1501
+      "commentCount": 1502
     },
     {
       "group": "장관급",
@@ -24262,7 +24304,7 @@
       "title": "요즘 대세 이선민 X 예원이 떴다!! K-방산의 미래 경쟁력을 키우는 비결 대공개 | MIL착취재 EP.01",
       "publishedAt": "2026-11-13T01:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/d6djb52CDYA/mqdefault.jpg",
-      "viewCount": 388297,
+      "viewCount": 388369,
       "likeCount": 2909,
       "commentCount": 975
     },
@@ -24348,7 +24390,7 @@
       "thumbnail": "https://i.ytimg.com/vi/nEaeTflu2Gc/mqdefault.jpg",
       "viewCount": 77169,
       "likeCount": 397,
-      "commentCount": 875
+      "commentCount": 874
     },
     {
       "group": "차관급",
@@ -24416,7 +24458,7 @@
       "title": "[LIVE] 🎥질병관리청장과 함께하는 보이는 라디오ㅣ승관 오네요 5회 ON-AIR",
       "publishedAt": "2026-11-12T20:54:46Z",
       "thumbnail": "https://i.ytimg.com/vi/QJKaBGiRyb8/mqdefault.jpg",
-      "viewCount": 347358,
+      "viewCount": 347359,
       "likeCount": 943,
       "commentCount": 2023
     },
@@ -24514,8 +24556,8 @@
       "title": "심-쿵하게 만든 그 말❤️ 이 대통령의 마음을 울렸다~?!#이재명 #대통령 #이재명대통령 #이재용 #ktv #이매진",
       "publishedAt": "2026-11-12T10:00:56Z",
       "thumbnail": "https://i.ytimg.com/vi/sYyQ9VJtkR4/mqdefault.jpg",
-      "viewCount": 156072,
-      "likeCount": 8266,
+      "viewCount": 156077,
+      "likeCount": 8265,
       "commentCount": 208
     },
     {
@@ -24599,7 +24641,7 @@
       "publishedAt": "2026-11-12T09:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/4eM9xccT7jA/mqdefault.jpg",
       "viewCount": 12644,
-      "likeCount": 99,
+      "likeCount": 100,
       "commentCount": 27
     },
     {
@@ -24626,7 +24668,7 @@
       "title": "말이 아닌 행동, 약속이 아닌 실행으로",
       "publishedAt": "2026-11-12T08:43:16Z",
       "thumbnail": "https://i.ytimg.com/vi/tAKMrYGSnyk/mqdefault.jpg",
-      "viewCount": 31243,
+      "viewCount": 31244,
       "likeCount": 6364,
       "commentCount": 301
     },
@@ -24738,7 +24780,7 @@
       "title": "충청에서 퍼올린 첫 삽",
       "publishedAt": "2026-11-12T07:46:20Z",
       "thumbnail": "https://i.ytimg.com/vi/rtjrdkvPVYs/mqdefault.jpg",
-      "viewCount": 104277,
+      "viewCount": 104272,
       "likeCount": 17056,
       "commentCount": 873
     },
@@ -24808,7 +24850,7 @@
       "title": "재명앤재용 #오늘뭐먹지🥄 삼성전자편",
       "publishedAt": "2026-11-12T07:30:16Z",
       "thumbnail": "https://i.ytimg.com/vi/VGmzkDSTvoc/mqdefault.jpg",
-      "viewCount": 300682,
+      "viewCount": 300667,
       "likeCount": 35248,
       "commentCount": 2153
     },
@@ -24822,7 +24864,7 @@
       "title": "10화🔎 취업·집·결혼… 청년들의 무거운 짐, 함께 덜어 줄 수 있을까요?",
       "publishedAt": "2026-11-12T06:26:43Z",
       "thumbnail": "https://i.ytimg.com/vi/ajXV7juxVSg/mqdefault.jpg",
-      "viewCount": 17516,
+      "viewCount": 17543,
       "likeCount": 44,
       "commentCount": 2
     },
@@ -24878,7 +24920,7 @@
       "title": "10년 취준 끝에 '대한민국 공군' 최종 합격한 신입사원 스펙 수준ㄷㄷ(feat. KF-21 보라매)",
       "publishedAt": "2026-11-12T05:41:21Z",
       "thumbnail": "https://i.ytimg.com/vi/R0YWJqArVrc/mqdefault.jpg",
-      "viewCount": 4772,
+      "viewCount": 4771,
       "likeCount": 70,
       "commentCount": 6
     },
@@ -24892,7 +24934,7 @@
       "title": "여러분이 달리고 싶은 거리(km)는?!🏃‍♂️",
       "publishedAt": "2026-11-12T05:40:14Z",
       "thumbnail": "https://i.ytimg.com/vi/QTNODQCbXRE/mqdefault.jpg",
-      "viewCount": 68274,
+      "viewCount": 68275,
       "likeCount": 697,
       "commentCount": 1469
     },
@@ -24990,7 +25032,7 @@
       "title": "식탁으로, 미래로, 세계로 해썹이 간다!",
       "publishedAt": "2026-11-12T04:41:51Z",
       "thumbnail": "https://i.ytimg.com/vi/eiaS7bCLOVw/mqdefault.jpg",
-      "viewCount": 187577,
+      "viewCount": 187686,
       "likeCount": 261,
       "commentCount": 0
     },
@@ -25228,8 +25270,8 @@
       "title": "충청 메가 왔다⚡️",
       "publishedAt": "2026-11-12T01:27:30Z",
       "thumbnail": "https://i.ytimg.com/vi/2ftzZQHWfZ4/mqdefault.jpg",
-      "viewCount": 516915,
-      "likeCount": 32304,
+      "viewCount": 516939,
+      "likeCount": 32307,
       "commentCount": 2158
     },
     {
@@ -25536,7 +25578,7 @@
       "title": "[무대 풀영상] 힛지스 코리아 그랜드 페스티벌 개막식 무대｜중소돌 대작전",
       "publishedAt": "2026-11-11T08:30:05Z",
       "thumbnail": "https://i.ytimg.com/vi/IIueC0sqt2w/mqdefault.jpg",
-      "viewCount": 5623,
+      "viewCount": 5626,
       "likeCount": 95,
       "commentCount": 17
     },
@@ -25606,7 +25648,7 @@
       "title": "길에 눈 안 쌓였는데 첫눈 맞다고? 기상청 관측 기준 공개 ❄️ #생생날씨정보통 #shorts",
       "publishedAt": "2026-11-11T08:00:29Z",
       "thumbnail": "https://i.ytimg.com/vi/WzYdhMjeecc/mqdefault.jpg",
-      "viewCount": 3342,
+      "viewCount": 3341,
       "likeCount": 50,
       "commentCount": 2
     },
@@ -25704,8 +25746,8 @@
       "title": "경찰특공대의 대테러 훈련 현장 공개!🚨",
       "publishedAt": "2026-11-11T07:15:23Z",
       "thumbnail": "https://i.ytimg.com/vi/ITZMdKcVsHg/mqdefault.jpg",
-      "viewCount": 48432,
-      "likeCount": 652,
+      "viewCount": 48450,
+      "likeCount": 653,
       "commentCount": 58
     },
     {
@@ -25746,7 +25788,7 @@
       "title": "\"급하게 뛰어오더니\" 깍듯하게 인사한 이유",
       "publishedAt": "2026-11-11T07:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/NGVkdKbqUBQ/mqdefault.jpg",
-      "viewCount": 408236,
+      "viewCount": 408292,
       "likeCount": 1954,
       "commentCount": 110
     },
@@ -25998,7 +26040,7 @@
       "title": "🎁고향사랑기부, 아직 안 하셨다면 주목!!!!",
       "publishedAt": "2026-11-11T04:44:11Z",
       "thumbnail": "https://i.ytimg.com/vi/i7XeTuzseWc/mqdefault.jpg",
-      "viewCount": 1967,
+      "viewCount": 1971,
       "likeCount": 94,
       "commentCount": 4
     },
@@ -26026,8 +26068,8 @@
       "title": "워메 이쁜 거~ 농촌 풍경에도 직불금이? | 풍년상회×낭만부부",
       "publishedAt": "2026-11-11T04:21:36Z",
       "thumbnail": "https://i.ytimg.com/vi/VCLNGwL4Bjo/mqdefault.jpg",
-      "viewCount": 255720,
-      "likeCount": 736,
+      "viewCount": 255760,
+      "likeCount": 735,
       "commentCount": 0
     },
     {
@@ -26040,8 +26082,8 @@
       "title": "공익직불제 OX 퀴즈! 당신의 선택은? | 풍년상회×낭만부부",
       "publishedAt": "2026-11-11T04:18:56Z",
       "thumbnail": "https://i.ytimg.com/vi/sQxW6PeudFw/mqdefault.jpg",
-      "viewCount": 1331988,
-      "likeCount": 2533,
+      "viewCount": 1332551,
+      "likeCount": 2534,
       "commentCount": 1
     },
     {
@@ -26054,8 +26096,8 @@
       "title": "공익직불제? 그게 뭔디?! | 풍년상회×낭만부부",
       "publishedAt": "2026-11-11T04:16:50Z",
       "thumbnail": "https://i.ytimg.com/vi/Uy-RtOfVCdM/mqdefault.jpg",
-      "viewCount": 991037,
-      "likeCount": 2555,
+      "viewCount": 991349,
+      "likeCount": 2557,
       "commentCount": 1
     },
     {
@@ -26152,7 +26194,7 @@
       "title": "1111.mp4",
       "publishedAt": "2026-11-11T02:15:27Z",
       "thumbnail": "https://i.ytimg.com/vi/bGoPPIKUEBQ/mqdefault.jpg",
-      "viewCount": 232731,
+      "viewCount": 232736,
       "likeCount": 33548,
       "commentCount": 7858
     },
@@ -26194,7 +26236,7 @@
       "title": "삐삐에서 스마트폰을 거쳐 AI까지, 우린 아직 성장 중🌱",
       "publishedAt": "2026-11-11T01:21:50Z",
       "thumbnail": "https://i.ytimg.com/vi/eeyZNhAkGrA/mqdefault.jpg",
-      "viewCount": 3044594,
+      "viewCount": 3046616,
       "likeCount": 81,
       "commentCount": 5
     },
@@ -26278,7 +26320,7 @@
       "title": "나의 살던 고향은🇰🇷",
       "publishedAt": "2026-11-11T00:53:57Z",
       "thumbnail": "https://i.ytimg.com/vi/-YGY3Xz6jH0/mqdefault.jpg",
-      "viewCount": 59193,
+      "viewCount": 59192,
       "likeCount": 10615,
       "commentCount": 542
     },
@@ -26292,7 +26334,7 @@
       "title": "10년 취준 끝에 '대한민국 공군' 최종 합격한 신입사원 스펙 수준ㄷㄷ(feat. KF-21 보라매)",
       "publishedAt": "2026-11-11T00:45:19Z",
       "thumbnail": "https://i.ytimg.com/vi/hbWod9ZnVgc/mqdefault.jpg",
-      "viewCount": 3038,
+      "viewCount": 3036,
       "likeCount": 43,
       "commentCount": 1
     },
@@ -26488,7 +26530,7 @@
       "title": "공소시효 만료 D-1 기소된 피의자 #shorts",
       "publishedAt": "2026-11-10T08:46:46Z",
       "thumbnail": "https://i.ytimg.com/vi/GhZNXxJp3I8/mqdefault.jpg",
-      "viewCount": 151219,
+      "viewCount": 151211,
       "likeCount": 1890,
       "commentCount": 106
     },
@@ -26572,7 +26614,7 @@
       "title": "\"모두가 진심\" 아이 곁에 모인 경찰들",
       "publishedAt": "2026-11-10T08:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/rFOURvO9mwE/mqdefault.jpg",
-      "viewCount": 78183,
+      "viewCount": 78162,
       "likeCount": 512,
       "commentCount": 16
     },
@@ -26628,8 +26670,8 @@
       "title": "국내 최초 장거리 백패킹 #동서트레일 열린다 | 2027년 정부예산안 Ep4.",
       "publishedAt": "2026-11-10T07:58:39Z",
       "thumbnail": "https://i.ytimg.com/vi/YzYAGVxsuNE/mqdefault.jpg",
-      "viewCount": 4868558,
-      "likeCount": 3019,
+      "viewCount": 4868560,
+      "likeCount": 3018,
       "commentCount": 50
     },
     {
@@ -26656,7 +26698,7 @@
       "title": "[119영상콘텐츠 공모전 대상(공동수상)] 고양소방서 CHECK! CHECK! 지상전투 꼭 기억해!",
       "publishedAt": "2026-11-10T07:28:10Z",
       "thumbnail": "https://i.ytimg.com/vi/zCmS2hfpW-s/mqdefault.jpg",
-      "viewCount": 848,
+      "viewCount": 846,
       "likeCount": 24,
       "commentCount": 1
     },
@@ -26670,7 +26712,7 @@
       "title": "나의 가슴에 별이 된 엄마 I 2026 호스피스 이용 수기 공모전 우수작",
       "publishedAt": "2026-11-10T07:25:48Z",
       "thumbnail": "https://i.ytimg.com/vi/j_oAkurVPNs/mqdefault.jpg",
-      "viewCount": 486,
+      "viewCount": 487,
       "likeCount": 10,
       "commentCount": 3
     },
@@ -26698,7 +26740,7 @@
       "title": "모두의 아이디어 TOP5 최초 공개",
       "publishedAt": "2026-11-10T07:21:36Z",
       "thumbnail": "https://i.ytimg.com/vi/6jzzkDoLSuI/mqdefault.jpg",
-      "viewCount": 2597,
+      "viewCount": 2596,
       "likeCount": 106,
       "commentCount": 11
     },
@@ -26712,7 +26754,7 @@
       "title": "진짜같은 광고를 넘어 진실을 알 수 있는 광고로 [공정위 AI 가상인물 표시 광고 캠페인]",
       "publishedAt": "2026-11-10T07:20:46Z",
       "thumbnail": "https://i.ytimg.com/vi/7uZvdl0fl34/mqdefault.jpg",
-      "viewCount": 372629,
+      "viewCount": 372632,
       "likeCount": 415,
       "commentCount": 500
     },
@@ -26726,7 +26768,7 @@
       "title": "올해는 김장 한 포기 더~",
       "publishedAt": "2026-11-10T07:17:01Z",
       "thumbnail": "https://i.ytimg.com/vi/Et5FOsDBLzY/mqdefault.jpg",
-      "viewCount": 42297,
+      "viewCount": 42296,
       "likeCount": 7805,
       "commentCount": 316
     },
@@ -26796,7 +26838,7 @@
       "title": "🍚쌀값은 어떻게 결정되나요? 쌀의 모든 것｜진지한농담 EP.5 수확기 쌀값 대책",
       "publishedAt": "2026-11-10T06:46:21Z",
       "thumbnail": "https://i.ytimg.com/vi/eDmjkR9Ngxc/mqdefault.jpg",
-      "viewCount": 947,
+      "viewCount": 948,
       "likeCount": 20,
       "commentCount": 1
     },
@@ -26978,7 +27020,7 @@
       "title": "2026 '혁신조달 탑티어' 선정기업 (주)엔젤로보틱스 I 조달청",
       "publishedAt": "2026-11-10T04:51:06Z",
       "thumbnail": "https://i.ytimg.com/vi/_Og_7Qm8kAQ/mqdefault.jpg",
-      "viewCount": 25410,
+      "viewCount": 25413,
       "likeCount": 872,
       "commentCount": 388
     },
@@ -27286,7 +27328,7 @@
       "title": "팝업 말고 청년들 고민 털러 성수 왔지유🎤 | 토크하러왔지유 EP.1",
       "publishedAt": "2026-11-09T09:00:20Z",
       "thumbnail": "https://i.ytimg.com/vi/hrS_Q812Afc/mqdefault.jpg",
-      "viewCount": 106346,
+      "viewCount": 106351,
       "likeCount": 265,
       "commentCount": 941
     },
@@ -27314,9 +27356,9 @@
       "title": "전세사기, 실제 피해사례로 알아보는 예방법과 지원 정책",
       "publishedAt": "2026-11-09T09:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/gzTgrVYrHO0/mqdefault.jpg",
-      "viewCount": 1580,
-      "likeCount": 141,
-      "commentCount": 62
+      "viewCount": 1581,
+      "likeCount": 143,
+      "commentCount": 63
     },
     {
       "group": "기타",
@@ -27342,7 +27384,7 @@
       "title": "드디어 약속의 무대! 캔디샵·힛지스 코그페 개막식 출격｜중소돌 대작전 EP.4",
       "publishedAt": "2026-11-09T08:29:08Z",
       "thumbnail": "https://i.ytimg.com/vi/rOaayU7Bj5U/mqdefault.jpg",
-      "viewCount": 226038,
+      "viewCount": 226039,
       "likeCount": 381,
       "commentCount": 67
     },
@@ -27440,8 +27482,8 @@
       "title": "[MPVA x BEATPELLA HOUSE] 'Team Korea 🇰🇷'",
       "publishedAt": "2026-11-09T08:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/zXoQZIpnBwk/mqdefault.jpg",
-      "viewCount": 211051,
-      "likeCount": 5103,
+      "viewCount": 211068,
+      "likeCount": 5104,
       "commentCount": 198
     },
     {
@@ -27552,7 +27594,7 @@
       "title": "대한민국 소방 여러분을 응원합니다",
       "publishedAt": "2026-11-09T06:44:11Z",
       "thumbnail": "https://i.ytimg.com/vi/vwzluC8HKbM/mqdefault.jpg",
-      "viewCount": 288167,
+      "viewCount": 288166,
       "likeCount": 29365,
       "commentCount": 1363
     },
@@ -27566,7 +27608,7 @@
       "title": "\"조수석에서 발이\" 가드레일까지 넘어 달렸다",
       "publishedAt": "2026-11-09T06:30:11Z",
       "thumbnail": "https://i.ytimg.com/vi/wpXNdCTSbr4/mqdefault.jpg",
-      "viewCount": 17811,
+      "viewCount": 17809,
       "likeCount": 195,
       "commentCount": 14
     },
@@ -27706,7 +27748,7 @@
       "title": "(26.11.9.) 제64주년 소방의 날 기념식 ｜목숨은 살리고 세상을 지키는 작은 신, 대한민국 소방",
       "publishedAt": "2026-11-09T02:59:58Z",
       "thumbnail": "https://i.ytimg.com/vi/z8bzso7NrU0/mqdefault.jpg",
-      "viewCount": 13577,
+      "viewCount": 13578,
       "likeCount": 965,
       "commentCount": 27
     },
@@ -27776,7 +27818,7 @@
       "title": "【월간 국가보훈부】2026년 11월호",
       "publishedAt": "2026-11-09T01:29:55Z",
       "thumbnail": "https://i.ytimg.com/vi/uxZ7Sc4P9zw/mqdefault.jpg",
-      "viewCount": 18543,
+      "viewCount": 18564,
       "likeCount": 139,
       "commentCount": 16
     },
@@ -27916,7 +27958,7 @@
       "title": "#𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 ㄴr는 ㄱr끔 눈물을 흘린ㄷr☆ | 2000년대 싸이월드 BGM 모음",
       "publishedAt": "2026-11-08T22:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/QRwf6B9Y2mA/mqdefault.jpg",
-      "viewCount": 18622,
+      "viewCount": 18693,
       "likeCount": 93,
       "commentCount": 3
     },
@@ -27958,8 +28000,8 @@
       "title": "올겨울 폭설일까, 한파일까? 기상청이 알려주는 엘니뇨의 진실 ❄️ #생생날씨정보통 #shorts",
       "publishedAt": "2026-11-07T10:16:50Z",
       "thumbnail": "https://i.ytimg.com/vi/lybISHEs0UQ/mqdefault.jpg",
-      "viewCount": 429950,
-      "likeCount": 2200,
+      "viewCount": 430441,
+      "likeCount": 2201,
       "commentCount": 88
     },
     {
@@ -252110,7 +252152,7 @@
     "videoUrl": "https://www.youtube.com/watch?v=WrUmUmBdg8U",
     "thumbnail": "https://i.ytimg.com/vi/WrUmUmBdg8U/mqdefault.jpg",
     "publishedAt": "2026-12-03T23:50:08Z",
-    "viewCount": 710543,
-    "deltaViews": 350010
+    "viewCount": 715418,
+    "deltaViews": 4875
   }
 }
